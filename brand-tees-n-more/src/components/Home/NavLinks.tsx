@@ -1,4 +1,4 @@
-import Logo from "../assets/davine-website-logo.jpg";
+import Logo from "../../assets/davine-website-logo.jpg";
 
 export function NavLinks() {
   return (

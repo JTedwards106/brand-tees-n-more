@@ -1,7 +1,7 @@
-import { Footer } from "../components/Footer";
-import { Header } from "../components/Header";
-import { HeroHeader } from "../components/HeroHeader";
-import { TwoColGridLayout } from "../components/TwoColGridLayout";
+import { Footer } from "../components/Home/Footer";
+import { Header } from "../components/Home/Header";
+import { HeroHeader } from "../components/Home/HeroHeader";
+import { TwoColGridLayout } from "../components/Home/TwoColGridLayout";
 
 export function HomePage() {
   return (

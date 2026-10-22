@@ -1,6 +1,6 @@
 import { Filter } from "./Filter";
 import { NoticeBox } from "./NoticeBox";
-import { WhatsappCard } from "./WhatsappCard";
+import { WhatsappCard } from "../Home/WhatsappCard";
 
 export function SideBar() {
   return (

@@ -1,4 +1,4 @@
-import { NavLinks } from "./NavLinks";
+import { NavLinks } from "../Home/NavLinks";
 
 export function Header() {
   return (
