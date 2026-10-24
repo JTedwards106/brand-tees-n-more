@@ -8,7 +8,25 @@
     "brand": "Nike",
     "price": 5200,
     "sizes": ["S", "M", "L", "XL"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   },
   {
     "id": "adidas-trefoil-heavyweight-tee",
@@ -19,7 +37,25 @@
     "brand": "Adidas",
     "price": 4800,
     "sizes": ["M", "L", "XL"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   },
   {
     "id": "puma-speedcat-racing-tee",
@@ -42,7 +78,25 @@
     "brand": "Reebok",
     "price": 3900,
     "sizes": ["M", "L"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   },
   {
     "id": "guess-original-triangle-icon-tee",
@@ -53,7 +107,25 @@
     "brand": "Guess",
     "price": 5800,
     "sizes": ["L", "XL", "XXL"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   },
   {
     "id": "adidas-archival-3-stripes-tee",
@@ -76,7 +148,25 @@
     "brand": "Nike",
     "price": 5000,
     "sizes": ["M", "L"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   },
   {
     "id": "puma-retro-contrast-track-tee",
@@ -87,7 +177,25 @@
     "brand": "Puma",
     "price": 4400,
     "sizes": ["S", "M"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   },
   {
     "id": "reebok-athletic-dept-vintage-tee",
@@ -98,6 +206,24 @@
     "brand": "Reebok",
     "price": 3800,
     "sizes": ["L", "XL"],
-    "inStock": true
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
+        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
+        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
+        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
+      },
+      {
+        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
+        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+      }
+    ]
   }
 ]
