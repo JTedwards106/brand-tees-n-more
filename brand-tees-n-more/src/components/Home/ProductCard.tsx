@@ -1,7 +1,6 @@
 import { useState } from "react";
 import type { Product, Size } from "../../data/products";
-
-const formatPrice = (n: number) => `$${n.toLocaleString("en-JM")} JMD`;
+import { formatPrice } from "../../utils/formatPrice";
 
 type ProductCardProps = {
   product: Product;

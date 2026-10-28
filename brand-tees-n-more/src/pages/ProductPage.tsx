@@ -1,211 +1,106 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { useParams } from "react-router-dom";
 import { ProductHeader } from "../components/Product/ProductHeader";
-import type { Size } from "../data/products";
+import { ProductGallery } from "../components/Product/ProductGallery";
+import { ProductDetails } from "../components/Product/ProductDetails";
+import { products, type Product, type Size } from "../data/products";
+import { useCart } from "../context/useCart";
+import { formatPrice } from "../utils/formatPrice";
+
+const MAX_QUANTITY = 4;
 
 export function ProductPage() {
-  const [selectedSize, setSelectedSize] = useState<Size>("M");
+  const { id } = useParams();
+  const product = products.find((p) => p.id === id);
+
+  if (!product) {
+    return <p className="px-margin mt-space-md">Shirt not found.</p>;
+  }
+  // key resets size, quantity and toast when you move to a different shirt
+  return <ProductView key={product.id} product={product} />;
+}
+
+function ProductView({ product }: { product: Product }) {
+  const { addItem } = useCart();
+  const [selectedSize, setSelectedSize] = useState<Size | null>(null);
   const [quantity, setQuantity] = useState(1);
-  const [toastMessage, setToastMessage] = useState("Added to bag!");
+  const [toastMessage, setToastMessage] = useState("");
   const [isToastVisible, setIsToastVisible] = useState(false);
+  const toastTimer = useRef<number | undefined>(undefined);
+
+  useEffect(() => () => window.clearTimeout(toastTimer.current), []);
 
   function changeQuantity(change: number) {
-    setQuantity((currentQuantity) =>
-      Math.min(4, Math.max(1, currentQuantity + change)),
-    );
+    setQuantity((q) => Math.min(MAX_QUANTITY, Math.max(1, q + change)));
   }
 
   function addToBag() {
+    if (!selectedSize || !product.inStock) return;
+    addItem(product, selectedSize);
     setToastMessage(`${quantity}x (${selectedSize}) added to bag!`);
     setIsToastVisible(true);
-    window.setTimeout(() => setIsToastVisible(false), 2400);
+    window.clearTimeout(toastTimer.current);
+    toastTimer.current = window.setTimeout(
+      () => setIsToastVisible(false),
+      2400,
+    );
   }
+
+  const canAdd = product.inStock && selectedSize !== null;
 
   return (
     <>
       <ProductHeader />
       <main className="flex-1 flex flex-col relative w-full pt-16 bg-surface">
         <div className="flex flex-col w-full pb-32">
-          <section className="px-margin mt-space-lg flex flex-col gap-space-md">
-            <div className="flex flex-col gap-1">
-              <div className="flex items-center justify-between">
-                <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
-                  Original Street Drop
-                </span>
-                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-secondary-container/70 text-on-secondary-container font-label-sm text-label-sm">
-                  <span className="w-1.5 h-1.5 rounded-full bg-primary-container"></span>
-                  <span>4 in stock in Kingston</span>
-                </div>
-              </div>
-              <h2 className="font-headline-md text-headline-md text-on-surface">
-                Retro Club Essential Tee
-              </h2>
-              <div className="flex items-baseline gap-2 mt-1">
-                <span className="font-price-tag text-price-tag text-primary-container drop-shadow-sm">
-                  $5,200 JMD
-                </span>
-                <span className="font-body-sm text-body-sm text-secondary line-through">
-                  $6,500 JMD
-                </span>
-              </div>
-            </div>
-            <p className="font-body-md text-body-md text-on-surface-variant">
-              100% heavyweight combed cotton (240 GSM). Relaxed streetwear boxy
-              cut with ribbed collar. Breathable fabric made for warm Jamaican
-              weather.
-            </p>
-            <div className="flex flex-col gap-space-xs mt-1">
-              <div className="flex items-center justify-between">
-                <span className="font-label-lg text-label-lg text-on-surface">
-                  Select Size
-                </span>
-                <span className="font-label-sm text-label-sm text-primary underline underline-offset-4 cursor-pointer">
-                  Fit Advice
-                </span>
-              </div>
-              <div className="grid grid-cols-5 gap-2" id="size-selector-group">
-                <button
-                  className={`size-chip h-12 rounded-full font-label-lg text-label-lg flex items-center justify-center transition-all ${selectedSize === "S" ? "bg-inverse-surface text-inverse-on-surface shadow-md scale-105" : "bg-surface-container text-on-surface active:scale-95 shadow-sm"}`}
-                  onClick={() => setSelectedSize("S")}
-                >
-                  S
-                </button>
-                <button
-                  className={`size-chip h-12 rounded-full font-label-lg text-label-lg flex items-center justify-center transition-all ${selectedSize === "M" ? "bg-inverse-surface text-inverse-on-surface shadow-md scale-105" : "bg-surface-container text-on-surface active:scale-95 shadow-sm"}`}
-                  onClick={() => setSelectedSize("M")}
-                >
-                  M
-                </button>
-                <button
-                  className={`size-chip h-12 rounded-full font-label-lg text-label-lg flex items-center justify-center transition-all ${selectedSize === "L" ? "bg-inverse-surface text-inverse-on-surface shadow-md scale-105" : "bg-surface-container text-on-surface active:scale-95 shadow-sm"}`}
-                  onClick={() => setSelectedSize("L")}
-                >
-                  L
-                </button>
-                <button
-                  className="h-12 rounded-full font-label-lg text-label-lg flex items-center justify-center bg-surface-container-low text-outline/50 line-through cursor-not-allowed"
-                  disabled
-                >
-                  XL
-                </button>
-                <button
-                  className="h-12 rounded-full font-label-lg text-label-lg flex items-center justify-center bg-surface-container-low text-outline/50 line-through cursor-not-allowed"
-                  disabled
-                >
-                  XXL
-                </button>
-              </div>
-              <div className="flex items-center gap-2 mt-1 px-3 py-2 bg-surface-container-low rounded-DEFAULT text-on-surface-variant">
-                <span className="material-symbols-outlined text-[18px] text-tertiary">
-                  stylus
-                </span>
-                <p className="font-body-sm text-body-sm">
-                  <strong className="text-on-surface font-semibold">
-                    Dave's fit tip:
-                  </strong>
-                  Fits true to size, size up for oversized streetwear look.
-                </p>
-              </div>
-            </div>
-            <div className="flex items-center justify-between pt-1">
-              <span className="font-label-lg text-label-lg text-on-surface">
-                Quantity
-              </span>
-              <div className="flex items-center bg-surface-container-high rounded-full p-1 shadow-inner">
-                <button
-                  aria-label="Decrease quantity"
-                  className="w-10 h-10 flex items-center justify-center rounded-full bg-surface text-on-surface active:scale-90 transition-transform shadow-sm"
-                  onClick={() => changeQuantity(-1)}
-                >
-                  <span className="material-symbols-outlined text-[18px]">
-                    remove
-                  </span>
-                </button>
-                <span
-                  className="w-12 text-center font-title-lg text-title-lg text-on-surface select-none"
-                  id="quantity-val"
-                >
-                  {quantity}
-                </span>
-                <button
-                  aria-label="Increase quantity"
-                  className="w-10 h-10 flex items-center justify-center rounded-full bg-surface text-on-surface active:scale-90 transition-transform shadow-sm"
-                  onClick={() => changeQuantity(1)}
-                >
-                  <span className="material-symbols-outlined text-[18px]">
-                    add
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div className="bg-surface-container-high rounded-lg p-space-md shadow-sm flex flex-col gap-space-sm">
-              <div className="flex items-start gap-space-sm">
-                <div className="w-9 h-9 rounded-full bg-primary-container/20 text-on-primary-container flex items-center justify-center shrink-0">
-                  <span className="material-symbols-outlined text-[20px]">
-                    local_shipping
-                  </span>
-                </div>
-                <div className="flex flex-col min-w-0">
-                  <span className="font-label-lg text-label-lg text-on-surface">
-                    Speedy Local Dispatch
-                  </span>
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1 text-on-surface-variant font-body-sm text-body-sm">
-                    <span className="flex items-center gap-1 font-semibold text-primary">
-                      <span className="material-symbols-outlined text-[16px]">
-                        location_on
-                      </span>
-                      Kingston Pickup (Free)
-                    </span>
-                    <span className="text-outline-variant">•</span>
-                    <span>Knutsford Islandwide (~$800 JMD)</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="bg-primary-fixed/30 rounded-lg p-space-md shadow-sm">
-              <div className="flex items-start gap-space-sm">
-                <span className="material-symbols-outlined text-[20px] text-tertiary shrink-0 mt-0.5">
-                  verified_user
-                </span>
-                <p className="font-body-sm text-body-sm text-on-tertiary-fixed-variant leading-relaxed">
-                  <strong className="font-semibold">Friendly Reminder:</strong>
-                  Availability is directly confirmed when Dave reaches out on
-                  WhatsApp before any order is finalized. Zero pressure reserve!
-                </p>
-              </div>
-            </div>
-          </section>
+          <ProductGallery product={product} />
+          <ProductDetails
+            product={product}
+            selectedSize={selectedSize}
+            onSizeChange={setSelectedSize}
+            quantity={quantity}
+            maxQuantity={MAX_QUANTITY}
+            onQuantityChange={changeQuantity}
+          />
+
           <div
-            className={`fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-space-md py-space-xs rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 ${isToastVisible ? "opacity-100 translate-y-2" : "opacity-0 pointer-events-none"}`}
-            id="cart-toast"
+            role="status"
+            className={`fixed top-20 left-1/2 -translate-x-1/2 z-50 bg-inverse-surface text-inverse-on-surface px-space-md py-space-xs rounded-full shadow-lg transition-all duration-300 flex items-center gap-2 ${
+              isToastVisible
+                ? "opacity-100 translate-y-2"
+                : "opacity-0 pointer-events-none"
+            }`}
           >
-            <span className="material-symbols-outlined text-[18px] text-primary-container">
-              check_circle
+            <span className="text-[18px] text-primary-container">
+              <i className="fa-solid fa-circle-check" aria-hidden="true"></i>
             </span>
-            <span className="font-label-md text-label-md" id="toast-message">
-              {toastMessage}
-            </span>
+            <span className="font-label-md text-label-md">{toastMessage}</span>
           </div>
-          <div className="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_-8px_24px_rgba(13,28,47,0.08)] px-margin py-3 pb-safe">
+
+          <div className="fixed bottom-0 inset-x-0 z-40 bg-surface-container-lowest/95 backdrop-blur-xl shadow-[0_-8px_24px_rgba(13,28,47,0.08)] px-margin pt-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))]">
             <div className="flex items-center justify-between gap-space-md max-w-lg mx-auto">
               <div className="flex flex-col shrink-0">
                 <span className="font-label-sm text-label-sm text-secondary">
-                  Total Estimate
+                  Total estimate
                 </span>
-                <span
-                  className="font-price-tag text-price-tag text-primary-container leading-none"
-                  id="bottom-total-display"
-                >
-                  ${(quantity * 5200).toLocaleString()} JMD
+                <span className="font-price-tag text-price-tag text-primary-container leading-none">
+                  {formatPrice(product.price * quantity)}
                 </span>
               </div>
               <button
-                className="flex-1 h-14 bg-primary-container text-on-primary-container rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all hover:brightness-105"
+                type="button"
+                disabled={!canAdd}
                 onClick={addToBag}
+                className="flex-1 h-14 bg-primary-container text-on-primary-container rounded-full font-label-lg text-label-lg flex items-center justify-center gap-2 shadow-md active:scale-[0.98] transition-all hover:brightness-105 disabled:opacity-50 disabled:cursor-not-allowed"
               >
-                <span className="material-symbols-outlined text-[22px]">
-                  shopping_bag
+                <i className="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                <span>
+                  {!product.inStock
+                    ? "Sold out"
+                    : selectedSize
+                      ? "Add to request bag"
+                      : "Select a size"}
                 </span>
-                <span>Add to cart</span>
               </button>
             </div>
           </div>

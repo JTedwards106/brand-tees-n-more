@@ -1,6 +1,7 @@
 import data from "../backend/products.json";
 
-export type Size = "S" | "M" | "L" | "XL" | "XXL";
+export const SIZES = ["S", "M", "L", "XL", "XXL"] as const;
+export type Size = (typeof SIZES)[number];
 
 export type GalleryImage = {
   src: string;
@@ -18,6 +19,10 @@ export type Product = {
   inStock: boolean;
   note?: string;
   galleryImages?: GalleryImage[];
+  tagline?: string; // "Original Street Drop"
+  compareAtPrice?: number; // old price, shown crossed out
+  fitTip?: string;
+  stockCount?: number;
 };
 
 export const products = data as Product[];
