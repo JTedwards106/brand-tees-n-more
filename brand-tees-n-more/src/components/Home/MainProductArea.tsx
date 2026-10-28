@@ -1,12 +1,16 @@
+import { Link } from "react-router";
 import { products } from "../../data/products";
 import { ActiveFilters } from "./ActiveFilters";
 import { ProductCard } from "./ProductCard";
+import { useCart } from "../../context/useCart";
 
 type MainProductAreaProps = {
   onOpenFilters: () => void;
 };
 
 export function MainProductArea({ onOpenFilters }: MainProductAreaProps) {
+  const { addItem } = useCart();
+
   return (
     <div className="flex-1 min-w-0 flex flex-col gap-space-md lg:gap-space-lg">
       {/*Active Filters Chips Bar*/}
@@ -14,11 +18,9 @@ export function MainProductArea({ onOpenFilters }: MainProductAreaProps) {
       {/*3-Column Desktop Product Catalog Grid*/}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-desktop">
         {products.map((p) => (
-          <ProductCard
-            key={p.id}
-            product={p}
-            onAdd={(product, size) => console.log(product.id, size)}
-          />
+          <Link key={p.id} to={`/product/${p.id}`}>
+            <ProductCard product={p} onAdd={addItem} />
+          </Link>
         ))}
       </div>
       {/* Catalog Pagination / Indicator */}

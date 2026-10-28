@@ -35,27 +35,27 @@ export function Footer() {
             </h4>
             <ul className="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
               <li className="hover:text-primary transition-colors">
-                <a data-path="shop-tees" href="#">
+                <a data-path="shop-tees" href="/">
                   Nike Sportswear &amp; Club Tees
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
-                <a data-path="shop-tees" href="#">
+                <a data-path="shop-tees" href="/">
                   Adidas Originals Trefoil Drops
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
-                <a data-path="shop-tees" href="#">
+                <a data-path="shop-tees" href="/">
                   Puma Graphic Street Line
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
-                <a data-path="shop-tees" href="#">
+                <a data-path="shop-tees" href="/">
                   Reebok classNameic Vector Collection
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
-                <a data-path="shop-tees" href="#">
+                <a data-path="shop-tees" href="/">
                   Guess Triangle Logo Apparel
                 </a>
               </li>
@@ -81,7 +81,12 @@ export function Footer() {
                 <span className="text-primary text-base">
                   <i className="fa-brands fa-instagram"></i>
                 </span>
-                <a className="hover:text-primary transition-colors" href="#">
+                <a
+                  className="hover:text-primary transition-colors"
+                  href="https://www.instagram.com/brandteesnmore/"
+                  rel="noopener noreferrer"
+                  target="_blank"
+                >
                   @brandteesnmore (Instagram)
                 </a>
               </li>

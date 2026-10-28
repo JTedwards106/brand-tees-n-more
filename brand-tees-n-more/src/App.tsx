@@ -1,8 +1,23 @@
+import { Route, Routes } from "react-router";
 import "./App.css";
+import { ScrollToTop } from "./components/ScrollToTop";
+import { CartPage } from "./pages/CartPage";
 import { HomePage } from "./pages/HomePage";
+import { NotFoundPage } from "./pages/NotFoundPage";
+import { ProductPage } from "./pages/ProductPage";
 
 function App() {
-  return <HomePage />;
+  return (
+    <>
+      <ScrollToTop />
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/product/:id" element={<ProductPage />} />
+        <Route path="/cart" element={<CartPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+    </>
+  );
 }
 
 export default App;

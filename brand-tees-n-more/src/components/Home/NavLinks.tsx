@@ -1,6 +1,9 @@
+import { NavLink } from "react-router";
 import Logo from "../../assets/davine-website-logo.jpg";
+import { useCart } from "../../context/useCart";
 
 export function NavLinks() {
+  const { count } = useCart();
   return (
     <div className="flex w-full flex-wrap items-center justify-between gap-x-gutter-desktop gap-y-space-sm xl:flex-nowrap">
       <div className="flex items-center gap-space-sm sm:gap-space-md shrink-0">
@@ -10,12 +13,16 @@ export function NavLinks() {
           src={Logo}
         />
         <div className="flex flex-col">
-          <span className="font-title-lg text-base sm:text-title-lg text-on-surface leading-tight">
-            Brand Tees n more
-          </span>
-          <span className="hidden sm:block font-label-sm text-label-sm text-primary font-bold uppercase">
-            Good Fabric, Great Feeling
-          </span>
+          <NavLink to={"/"}>
+            <span className="font-title-lg text-base sm:text-title-lg text-on-surface leading-tight">
+              Brand Tees n more
+            </span>
+          </NavLink>
+          <NavLink to={"/"}>
+            <span className="hidden sm:block font-label-sm text-label-sm text-primary font-bold uppercase">
+              Good Fabric, Great Feeling
+            </span>
+          </NavLink>
         </div>
       </div>
       <div className="order-3 w-full xl:order-none xl:flex-1 xl:max-w-[560px] xl:mx-space-md">
@@ -33,29 +40,31 @@ export function NavLinks() {
       </div>
       <div className="flex items-center gap-space-sm sm:gap-space-md shrink-0">
         <a
-          className="hidden lg:inline-flex items-center gap-space-xs bg-[#25D366] text-white px-space-md py-space-sm rounded-full font-label-md text-label-md shadow-sm hover:opacity-95 transition-all"
-          href="https://wa.me/18768525966"
+          aria-label="Chat on WhatsApp"
+          className="flex items-center justify-center gap-space-xs bg-[#25D366] text-white px-space-sm sm:px-space-md py-space-sm rounded-full font-label-md text-label-md shadow-sm hover:opacity-95 transition-all"
+          href="https://wa.me/18765558337"
           rel="noopener noreferrer"
           target="_blank"
         >
           <span className="text-lg leading-none">
             <i className="fa-brands fa-whatsapp" aria-hidden="true"></i>{" "}
           </span>
-          <span>Chat on WhatsApp +1 876 555-8337</span>
+          <span className="hidden sm:inline">Chat on WhatsApp</span>
         </a>
 
-        <button
+        <NavLink
+          to={"/cart"}
+          aria-label={`Cart, ${count} item${count === 1 ? "" : "s"}`}
           className="inline-flex items-center gap-space-xs bg-on-surface text-surface-container-lowest px-space-sm sm:px-space-md py-space-sm rounded-full font-label-md text-label-md hover:bg-on-surface/90 transition-all"
-          type="button"
         >
           <span className="text-base">
             <i className="fa-solid fa-cart-shopping"></i>
           </span>
           <span className="hidden sm:inline">Cart</span>
           <span className="bg-primary-container text-on-primary-container font-label-sm text-label-sm px-space-xs py-0.5 rounded-full">
-            2
+            {count}
           </span>
-        </button>
+        </NavLink>
       </div>
     </div>
   );

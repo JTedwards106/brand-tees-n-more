@@ -8,6 +8,8 @@ type ProductDetailsProps = {
   quantity: number;
   maxQuantity: number;
   onQuantityChange: (change: number) => void;
+  onAddToBag: () => void;
+  canAdd: boolean;
 };
 
 export function ProductDetails({
@@ -17,6 +19,8 @@ export function ProductDetails({
   quantity,
   maxQuantity,
   onQuantityChange,
+  onAddToBag,
+  canAdd,
 }: ProductDetailsProps) {
   const soldOut = !product.inStock;
   const stockLabel = soldOut
@@ -26,9 +30,12 @@ export function ProductDetails({
       : "In stock";
 
   return (
-    <section className="px-margin mt-space-lg flex flex-col gap-space-md">
+    <section className="flex flex-col gap-space-md rounded-lg bg-surface-container-lowest p-space-md shadow-sm lg:p-space-lg">
       <div className="flex flex-col gap-1">
-        <div className="flex items-center justify-between">
+        <div className="flex flex-wrap items-center justify-between gap-space-xs">
+          <span className="inline-flex w-fit items-center rounded-full bg-inverse-surface px-space-md py-1 font-label-md text-label-md font-bold uppercase tracking-widest text-inverse-on-surface">
+            {product.brand}
+          </span>
           {product.tagline && (
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
               {product.tagline}
@@ -39,9 +46,9 @@ export function ProductDetails({
             <span>{stockLabel}</span>
           </div>
         </div>
-        <h2 className="font-headline-md text-headline-md text-on-surface">
+        <h1 className="font-headline-md text-headline-md text-inverse-surface lg:text-headline-lg">
           {product.name}
-        </h2>
+        </h1>
         <div className="flex items-baseline gap-2 mt-1">
           <span className="font-price-tag text-price-tag text-primary-container drop-shadow-sm">
             {formatPrice(product.price)}
@@ -57,6 +64,8 @@ export function ProductDetails({
       <p className="font-body-md text-body-md text-on-surface-variant">
         {product.description}
       </p>
+
+      <hr className="my-space-xs h-px border-0 bg-outline-variant/40" />
 
       <div className="flex flex-col gap-space-xs mt-1">
         <span className="font-label-lg text-label-lg text-on-surface">
@@ -137,6 +146,32 @@ export function ProductDetails({
         </div>
       </div>
 
+      <div className="hidden items-center gap-space-sm lg:flex">
+        <div className="flex shrink-0 flex-col">
+          <span className="font-label-sm text-label-sm text-secondary">
+            Estimate
+          </span>
+          <span className="font-price-tag text-price-tag text-primary">
+            {formatPrice(product.price * quantity)}
+          </span>
+        </div>
+        <button
+          type="button"
+          disabled={!canAdd}
+          onClick={onAddToBag}
+          className="flex h-12 flex-1 items-center justify-center gap-space-xs rounded-full bg-primary-container px-space-md font-label-md text-label-md text-on-primary-container shadow-sm transition-all hover:brightness-105 disabled:cursor-not-allowed disabled:opacity-50"
+        >
+          <i className="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span>
+            {soldOut
+              ? "Sold out"
+              : selectedSize
+                ? "Add to request bag"
+                : "Select a size"}
+          </span>
+        </button>
+      </div>
+
       <div className="bg-surface-container-high rounded-lg p-space-md shadow-sm flex items-start gap-space-sm">
         <div className="w-9 h-9 rounded-full bg-primary-container/20 text-on-primary-container flex items-center justify-center shrink-0">
           <i className="fa-solid fa-truck-fast" aria-hidden="true"></i>
@@ -156,14 +191,16 @@ export function ProductDetails({
         </div>
       </div>
 
-      <div className="bg-primary-fixed/30 rounded-lg p-space-md shadow-sm flex items-start gap-space-sm">
+      <div className="rounded-lg bg-[#FFF8E7] p-space-md shadow-sm flex items-start gap-space-sm">
         <span className="text-[20px] text-tertiary shrink-0 mt-0.5">
           <i className="fa-solid fa-shield-halved" aria-hidden="true"></i>
         </span>
         <p className="font-body-sm text-body-sm text-on-tertiary-fixed-variant leading-relaxed">
-          <strong className="font-semibold">Friendly reminder: </strong>
-          Availability is confirmed when we reach out on WhatsApp, before any
-          order is finalized.
+          <strong className="font-semibold">
+            No online payment required.{" "}
+          </strong>
+          This is a request only. Availability is confirmed when we reach out on
+          WhatsApp, before any order is finalized.
         </p>
       </div>
     </section>

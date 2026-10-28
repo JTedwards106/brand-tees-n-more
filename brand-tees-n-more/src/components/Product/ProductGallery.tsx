@@ -15,14 +15,14 @@ export function ProductGallery({ product }: ProductGalleryProps) {
   const activeImage = images[activeImageIndex];
 
   return (
-    <section className="px-margin mt-space-md">
+    <section className="mt-space-md lg:mt-0">
       <div className="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low shadow-md">
         <img
           alt={activeImage.alt}
           className="w-full h-full object-cover transition-opacity duration-300"
           src={activeImage.src}
         />
-        <span className="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm tracking-wider uppercase">
+        <span className="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm tracking-wider uppercase lg:hidden">
           {product.brand}
         </span>
         <div className="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full text-on-surface flex items-center gap-1 shadow-sm">
