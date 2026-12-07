@@ -1,5 +1,9 @@
-import { useState } from "react";
-import type { Product, Size } from "../../data/products";
+import {
+  getDefaultSize,
+  type Product,
+  type Size,
+} from "../../data/products";
+import { Link } from "react-router";
 import { formatPrice } from "../../utils/formatPrice";
 
 type ProductCardProps = {
@@ -8,8 +12,8 @@ type ProductCardProps = {
 };
 
 export function ProductCard({ product, onAdd }: ProductCardProps) {
-  const [selectedSize, setSelectedSize] = useState<Size | null>(null);
   const soldOut = !product.inStock;
+  const defaultSize = getDefaultSize(product);
 
   return (
     <article
@@ -17,9 +21,13 @@ export function ProductCard({ product, onAdd }: ProductCardProps) {
         soldOut ? "opacity-60" : "hover:shadow-xl group"
       }`}
     >
-      <div className="relative w-full aspect-square rounded-DEFAULT overflow-hidden bg-surface-container-low mb-space-md">
+      <Link
+        to={`/product/${product.id}`}
+        aria-label={`View ${product.name}`}
+        className="relative mb-space-md block aspect-square w-full overflow-hidden rounded-DEFAULT bg-surface-container-low"
+      >
         <img
-          className={`w-full h-full object-cover transition-transform duration-500 ${
+          className={`h-full w-full object-cover transition-transform duration-500 ${
             soldOut ? "grayscale" : "group-hover:scale-105"
           }`}
           src={product.image}
@@ -41,18 +49,21 @@ export function ProductCard({ product, onAdd }: ProductCardProps) {
             {soldOut ? "Sold Out" : "In Stock"}
           </span>
         </div>
-      </div>
+      </Link>
 
       <div className="flex flex-col flex-1">
         <div className="flex items-baseline justify-between gap-space-xs mb-1">
-          <h3
-            className={`font-title-lg text-title-lg transition-colors ${
-              soldOut
-                ? "text-on-surface-variant line-through"
-                : "text-on-surface group-hover:text-primary"
-            }`}
-          >
-            {product.name}
+          <h3>
+            <Link
+              to={`/product/${product.id}`}
+              className={`font-title-lg text-title-lg transition-colors ${
+                soldOut
+                  ? "text-on-surface-variant line-through"
+                  : "text-on-surface group-hover:text-primary"
+              }`}
+            >
+              {product.name}
+            </Link>
           </h3>
         </div>
 
@@ -70,32 +81,7 @@ export function ProductCard({ product, onAdd }: ProductCardProps) {
               {product.note}
             </p>
           )
-        ) : (
-          <div
-            className="flex flex-wrap items-center gap-space-xs mb-space-lg"
-            role="group"
-            aria-label="Choose a size"
-          >
-            <span className="font-label-sm text-label-sm text-on-surface-variant font-bold uppercase mr-1">
-              Sizes:
-            </span>
-            {product.sizes.map((size) => (
-              <button
-                key={size}
-                type="button"
-                aria-pressed={selectedSize === size}
-                onClick={() => setSelectedSize(size)}
-                className={`w-8 h-8 rounded-full font-label-sm text-label-sm transition-colors ${
-                  selectedSize === size
-                    ? "bg-inverse-surface text-inverse-on-surface shadow-sm"
-                    : "bg-surface-container text-on-surface hover:bg-surface-variant"
-                }`}
-              >
-                {size}
-              </button>
-            ))}
-          </div>
-        )}
+        ) : null}
 
         <div className="mt-auto">
           {soldOut ? (
@@ -112,15 +98,15 @@ export function ProductCard({ product, onAdd }: ProductCardProps) {
           ) : (
             <button
               type="button"
-              disabled={!selectedSize}
-              onClick={() => selectedSize && onAdd?.(product, selectedSize)}
-              className="w-full py-space-sm px-space-md rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md font-semibold hover:bg-on-surface hover:text-surface-container-lowest transition-all flex items-center justify-center gap-space-xs disabled:opacity-50 disabled:cursor-not-allowed"
+              disabled={!defaultSize}
+              onClick={() => defaultSize && onAdd?.(product, defaultSize)}
+              className="w-full py-space-sm px-space-md rounded-full bg-inverse-surface text-inverse-on-surface font-label-md text-label-md font-semibold hover:bg-on-surface hover:text-surface-container-lowest transition-all flex items-center justify-center gap-space-xs cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <span className="text-lg">
                 <i className="fa-solid fa-cart-plus" aria-hidden="true"></i>
               </span>
               <span>
-                {selectedSize ? "Add to Request Bag" : "Select a size"}
+                {defaultSize ? "Add to Request Bag" : "Unavailable"}
               </span>
             </button>
           )}

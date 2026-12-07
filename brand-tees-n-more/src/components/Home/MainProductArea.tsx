@@ -1,4 +1,3 @@
-import { Link } from "react-router";
 import { products } from "../../data/products";
 import { ActiveFilters } from "./ActiveFilters";
 import { ProductCard } from "./ProductCard";
@@ -18,9 +17,7 @@ export function MainProductArea({ onOpenFilters }: MainProductAreaProps) {
       {/*3-Column Desktop Product Catalog Grid*/}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-desktop">
         {products.map((p) => (
-          <Link key={p.id} to={`/product/${p.id}`}>
-            <ProductCard product={p} onAdd={addItem} />
-          </Link>
+          <ProductCard key={p.id} product={p} onAdd={addItem} />
         ))}
       </div>
       {/* Catalog Pagination / Indicator */}

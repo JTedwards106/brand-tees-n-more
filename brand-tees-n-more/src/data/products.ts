@@ -25,4 +25,10 @@ export type Product = {
   stockCount?: number;
 };
 
+export function getDefaultSize(product: Product): Size | undefined {
+  return product.sizes.includes("M")
+    ? "M"
+    : SIZES.find((size) => product.sizes.includes(size));
+}
+
 export const products = data as Product[];
