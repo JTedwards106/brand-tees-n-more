@@ -77,6 +77,13 @@ export function OrderRequestPage() {
       <>
         <OrderHeader />
         <main className="min-h-screen bg-surface px-margin pt-24 pb-space-2xl xl:px-margin-desktop xl:pt-28">
+          <Link
+            to="/"
+            className="mx-auto mb-space-md hidden max-w-xl items-center gap-space-xs rounded-full px-space-sm py-space-xs font-label-md text-label-md text-primary transition-colors hover:bg-surface-container xl:inline-flex"
+          >
+            <i className="fa-solid fa-arrow-left" aria-hidden="true" />
+            <span>Back to shop</span>
+          </Link>
           <section className="mx-auto flex max-w-xl flex-col items-center gap-space-md rounded-lg bg-surface-container-lowest p-space-xl text-center shadow-sm">
             <span className="flex h-14 w-14 items-center justify-center rounded-full bg-surface-container-high text-primary">
               <i
@@ -107,6 +114,13 @@ export function OrderRequestPage() {
       <OrderHeader />
       <main className="min-h-screen bg-surface pt-16 xl:pt-20">
         <div className="mx-auto max-w-[1200px] px-margin pb-56 pt-space-md lg:px-space-xl lg:pb-48 xl:px-margin-desktop xl:pt-space-lg">
+          <Link
+            to="/cart"
+            className="mb-space-md hidden items-center gap-space-xs rounded-full px-space-sm py-space-xs font-label-md text-label-md text-primary transition-colors hover:bg-surface-container xl:inline-flex"
+          >
+            <i className="fa-solid fa-arrow-left" aria-hidden="true" />
+            <span>Back to request bag</span>
+          </Link>
           <div className="mb-space-md flex items-center justify-between gap-space-sm">
             <div className="flex items-center gap-space-xs">
               <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-primary-container font-label-sm text-label-sm text-on-primary-container">

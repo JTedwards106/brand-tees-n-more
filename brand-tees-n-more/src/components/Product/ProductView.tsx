@@ -46,6 +46,13 @@ export function ProductView({ product }: { product: Product }) {
             aria-label="Breadcrumb"
             className="mb-space-lg flex items-center gap-space-xs font-body-sm text-body-sm text-on-surface-variant"
           >
+            <Link
+              className="hidden items-center gap-space-xs font-label-md text-label-md text-primary transition-colors hover:text-on-surface xl:inline-flex"
+              to="/"
+            >
+              <i className="fa-solid fa-arrow-left" aria-hidden="true" />
+              <span>Back to shop</span>
+            </Link>
             <Link className="hover:text-primary transition-colors" to="/">
               Home
             </Link>

@@ -18,6 +18,13 @@ export function CartPage() {
   return (
     <main className="min-h-screen bg-surface px-margin py-space-lg">
       <div className="mx-auto max-w-3xl">
+        <Link
+          to="/"
+          className="mb-space-md inline-flex items-center gap-space-xs rounded-full px-space-sm py-space-xs font-label-md text-label-md text-primary transition-colors hover:bg-surface-container"
+        >
+          <i className="fa-solid fa-arrow-left" aria-hidden="true" />
+          <span>Back to shop</span>
+        </Link>
         <h1 className="font-headline-md text-headline-md text-on-surface">
           Your request bag
         </h1>
