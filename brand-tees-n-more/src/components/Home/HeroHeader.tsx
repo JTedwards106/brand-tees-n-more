@@ -11,11 +11,11 @@ export function HeroHeader() {
             <span>Linstead Pickup • More products coming soon</span>
           </div>
           <h1 className="font-display-lg text-headline-lg-mobile sm:text-display-lg text-on-surface">
-            Shop Jamaican Streetwear Tees
+            Shop Clothes, Shoes &amp; More
           </h1>
           <p className="font-body-sm sm:font-body-lg text-body-sm sm:text-body-lg text-on-surface-variant leading-relaxed">
-            Hand-picked authentic graphic tees from Nike, Adidas, Puma, Reebok
-            &amp; Guess. Available for Kingston pickup and islandwide delivery.
+            Browse branded shirts, dresses, shoes, and slippers. Available for
+            Kingston pickup and islandwide delivery.
           </p>
         </div>
       </div>

@@ -1,25 +1,24 @@
 import { useState, type FormEvent } from "react";
 import { Link } from "react-router";
 import { OrderContactDetails } from "../components/Order/OrderContactDetails";
-import { OrderFulfillment } from "../components/Order/OrderFulfillment";
 import { OrderHeader } from "../components/Order/OrderHeader";
 import { OrderRequestActions } from "../components/Order/OrderRequestActions";
 import { OrderStickySubmit } from "../components/Order/OrderStickySubmit";
 import { OrderSummary } from "../components/Order/OrderSummary";
-import type { FulfillmentMethod } from "../components/Order/types";
 import { useCart } from "../context/useCart";
+import {
+  formatEstimatedTotal,
+  formatProductPrice,
+} from "../utils/formatPrice";
 
-const WHATSAPP_NUMBER = "18768525966";
+const WHATSAPP_NUMBER = "18764171110";
 
 export function OrderRequestPage() {
-  const { lines, count, total } = useCart();
+  const { lines, count, total, hasUnpricedItems } = useCart();
   const [summaryExpanded, setSummaryExpanded] = useState(true);
   const [fullName, setFullName] = useState("");
   const [phoneNumber, setPhoneNumber] = useState("");
   const [email, setEmail] = useState("");
-  const [fulfillment, setFulfillment] = useState<FulfillmentMethod>("delivery");
-  const [parish, setParish] = useState("");
-  const [deliveryAddress, setDeliveryAddress] = useState("");
   const [notes, setNotes] = useState("");
   const [consent, setConsent] = useState(false);
 
@@ -30,26 +29,37 @@ export function OrderRequestPage() {
     }
 
     const itemDetails = lines
-      .map(
-        ({ product, size, quantity }) =>
-          `- ${product.brand} ${product.name} (${size}) x${quantity}: $${(product.price * quantity).toLocaleString("en-JM")} JMD`,
-      )
-      .join("\n");
-    const fulfillmentDetails =
-      fulfillment === "pickup"
-        ? "Kingston pickup"
-        : `Parish delivery - ${parish}\nDelivery address / depot: ${deliveryAddress}`;
+      .map(({ product, size, quantity }, index) => {
+        const name =
+          product.brand &&
+          product.name
+            .toLowerCase()
+            .startsWith(`${product.brand.toLowerCase()} `)
+            ? product.name
+            : [product.brand, product.name].filter(Boolean).join(" ");
+
+        return [
+          `Product ${index + 1}: ${name}`,
+          new URL(product.image, window.location.origin).toString(),
+          `Size: ${size}`,
+          `Quantity: ${quantity}`,
+          `Price: ${formatProductPrice(product.price === null ? null : product.price * quantity)}`,
+        ].join("\n");
+      })
+      .join("\n\n--------------------\n\n");
     const message = [
       "Hello Dave! I'd like to send an order request for Brand Tees n more.",
       "",
       itemDetails,
       "",
-      `Estimated total: $${total.toLocaleString("en-JM")} JMD`,
+      `Estimated total: ${formatEstimatedTotal(total, hasUnpricedItems)}`,
+      ...(hasUnpricedItems
+        ? ["Items marked “Price on request” are not included in the estimate."]
+        : []),
       "",
       `Customer: ${fullName.trim()}`,
       `Phone: +1 (876) ${phoneNumber.trim()}`,
       ...(email.trim() ? [`Email: ${email.trim()}`] : []),
-      `Fulfillment: ${fulfillmentDetails}`,
       `Notes: ${notes.trim() || "None"}`,
       "",
       "I understand this is a request and availability will be confirmed before payment.",
@@ -78,13 +88,13 @@ export function OrderRequestPage() {
               Your request bag is empty
             </h1>
             <p className="font-body-md text-body-md text-on-surface-variant">
-              Add a tee to your bag before sending an order request.
+              Add a product to your bag before sending an order request.
             </p>
             <Link
               to="/"
               className="rounded-full bg-primary-container px-space-lg py-space-sm font-label-md text-label-md font-semibold text-on-primary-container"
             >
-              Browse tees
+              Browse products
             </Link>
           </section>
         </main>
@@ -122,6 +132,7 @@ export function OrderRequestPage() {
                 lines={lines}
                 count={count}
                 total={total}
+                hasUnpricedItems={hasUnpricedItems}
                 expanded={summaryExpanded}
                 onToggle={() => setSummaryExpanded((expanded) => !expanded)}
               />
@@ -134,14 +145,6 @@ export function OrderRequestPage() {
                 onFullNameChange={setFullName}
                 onPhoneNumberChange={setPhoneNumber}
                 onEmailChange={setEmail}
-              />
-              <OrderFulfillment
-                method={fulfillment}
-                parish={parish}
-                address={deliveryAddress}
-                onMethodChange={setFulfillment}
-                onParishChange={setParish}
-                onAddressChange={setDeliveryAddress}
               />
               <section className="flex flex-col gap-space-sm rounded-lg bg-surface-container-lowest p-space-md shadow-sm">
                 <div className="flex items-center gap-space-xs">
@@ -168,6 +171,7 @@ export function OrderRequestPage() {
               <OrderRequestActions
                 count={count}
                 total={total}
+                hasUnpricedItems={hasUnpricedItems}
                 consent={consent}
                 onConsentChange={setConsent}
               />
@@ -175,7 +179,11 @@ export function OrderRequestPage() {
           </form>
         </div>
       </main>
-      <OrderStickySubmit count={count} total={total} />
+      <OrderStickySubmit
+        count={count}
+        total={total}
+        hasUnpricedItems={hasUnpricedItems}
+      />
     </>
   );
 }

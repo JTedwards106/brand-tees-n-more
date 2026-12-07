@@ -1,5 +1,5 @@
-import { SIZES, type Product, type Size } from "../../data/products";
-import { formatPrice } from "../../utils/formatPrice";
+import type { Product, Size } from "../../data/products";
+import { formatProductPrice, formatPrice } from "../../utils/formatPrice";
 
 type ProductDetailsProps = {
   product: Product;
@@ -33,9 +33,11 @@ export function ProductDetails({
     <section className="flex flex-col gap-space-md rounded-lg bg-surface-container-lowest p-space-md shadow-sm lg:p-space-lg">
       <div className="flex flex-col gap-1">
         <div className="flex flex-wrap items-center justify-between gap-space-xs">
-          <span className="inline-flex w-fit items-center rounded-full bg-inverse-surface px-space-md py-1 font-label-md text-label-md font-bold uppercase tracking-widest text-inverse-on-surface">
-            {product.brand}
-          </span>
+          {product.brand && (
+            <span className="inline-flex w-fit items-center rounded-full bg-inverse-surface px-space-md py-1 font-label-md text-label-md font-bold uppercase tracking-widest text-inverse-on-surface">
+              {product.brand}
+            </span>
+          )}
           {product.tagline && (
             <span className="font-label-sm text-label-sm uppercase tracking-widest text-secondary font-bold">
               {product.tagline}
@@ -51,9 +53,11 @@ export function ProductDetails({
         </h1>
         <div className="flex items-baseline gap-2 mt-1">
           <span className="font-price-tag text-price-tag text-primary-container drop-shadow-sm">
-            {formatPrice(product.price)}
+            {formatProductPrice(product.price)}
           </span>
-          {product.compareAtPrice && product.compareAtPrice > product.price && (
+          {product.price !== null &&
+            product.compareAtPrice &&
+            product.compareAtPrice > product.price && (
             <span className="font-body-sm text-body-sm text-secondary line-through">
               {formatPrice(product.compareAtPrice)}
             </span>
@@ -76,7 +80,7 @@ export function ProductDetails({
           role="group"
           aria-label="Select a size"
         >
-          {SIZES.map((size) => {
+          {product.sizes.map((size) => {
             const available = !soldOut && product.sizes.includes(size);
             const active = selectedSize === size;
             return (
@@ -152,7 +156,9 @@ export function ProductDetails({
             Estimate
           </span>
           <span className="font-price-tag text-price-tag text-primary">
-            {formatPrice(product.price * quantity)}
+            {formatProductPrice(
+              product.price === null ? null : product.price * quantity,
+            )}
           </span>
         </div>
         <button

@@ -1,9 +1,11 @@
 import { NavLink } from "react-router";
 import Logo from "../../assets/davine-website-logo.jpg";
 import { useCart } from "../../context/useCart";
+import { useCatalog } from "../../context/CatalogContext";
 
 export function NavLinks() {
   const { count } = useCart();
+  const { searchQuery, setSearchQuery } = useCatalog();
   return (
     <div className="flex w-full flex-wrap items-center justify-between gap-x-gutter-desktop gap-y-space-sm xl:flex-nowrap">
       <div className="flex items-center gap-space-sm sm:gap-space-md shrink-0">
@@ -34,6 +36,8 @@ export function NavLinks() {
             aria-label="Search products"
             className="w-full pl-11 pr-space-md py-space-sm bg-surface-container-lowest text-on-surface font-body-md text-body-md rounded-full shadow-sm outline-none focus:ring-2 focus:ring-primary transition-shadow"
             placeholder="Search brand, style, size..."
+            onChange={(event) => setSearchQuery(event.target.value)}
+            value={searchQuery}
             type="text"
           />
         </div>

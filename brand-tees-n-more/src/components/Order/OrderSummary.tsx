@@ -1,5 +1,8 @@
 import type { useCart } from "../../context/useCart";
-import { formatPrice } from "../../utils/formatPrice";
+import {
+  formatEstimatedTotal,
+  formatProductPrice,
+} from "../../utils/formatPrice";
 
 type OrderLine = ReturnType<typeof useCart>["lines"][number];
 
@@ -7,6 +10,7 @@ type OrderSummaryProps = {
   lines: OrderLine[];
   count: number;
   total: number;
+  hasUnpricedItems: boolean;
   expanded: boolean;
   onToggle: () => void;
 };
@@ -15,6 +19,7 @@ export function OrderSummary({
   lines,
   count,
   total,
+  hasUnpricedItems,
   expanded,
   onToggle,
 }: OrderSummaryProps) {
@@ -34,14 +39,14 @@ export function OrderSummary({
           <span className="min-w-0">
             <span className="flex flex-wrap items-center gap-x-space-xs gap-y-1">
               <span className="font-title-lg text-title-lg text-on-surface">
-                Your selected tees
+                Your selected products
               </span>
               <span className="rounded-full bg-surface-container px-2 py-0.5 font-label-sm text-label-sm text-secondary">
                 {count} {count === 1 ? "item" : "items"}
               </span>
             </span>
             <span className="block font-body-sm text-body-sm text-secondary">
-              {expanded ? "Tap to hide item details" : "Tap to preview tees"}
+              {expanded ? "Tap to hide item details" : "Tap to preview items"}
             </span>
           </span>
         </span>
@@ -74,12 +79,15 @@ export function OrderSummary({
                     {product.name}
                   </p>
                   <p className="truncate font-body-sm text-body-sm text-secondary">
-                    {product.brand} · Size {size} · Qty {quantity}
+                    {product.brand ? `${product.brand} · ` : ""}
+                    Size {size} · Qty {quantity}
                   </p>
                 </div>
               </div>
               <span className="shrink-0 text-right font-label-md text-label-md font-semibold text-on-surface">
-                {formatPrice(product.price * quantity)}
+                {formatProductPrice(
+                  product.price === null ? null : product.price * quantity,
+                )}
               </span>
             </div>
           ))}
@@ -92,9 +100,14 @@ export function OrderSummary({
             Estimated total
           </span>
           <span className="text-right font-price-tag text-price-tag text-primary">
-            {formatPrice(total)}
+            {formatEstimatedTotal(total, hasUnpricedItems)}
           </span>
         </div>
+        {hasUnpricedItems && (
+          <p className="mt-2 text-right font-body-sm text-body-sm text-on-surface-variant">
+            Items marked “Price on request” are not included.
+          </p>
+        )}
         <p className="mt-2 flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
           <i className="fa-solid fa-truck-fast text-tertiary" aria-hidden="true" />
           Delivery fee, if any, will be confirmed by Dave.

@@ -83,6 +83,7 @@ type CartContextValue = {
   lines: CartLine[];
   count: number;
   total: number;
+  hasUnpricedItems: boolean;
   addItem: (product: Product, size: Size, quantity?: number) => void;
   removeItem: (productId: string, size: Size) => void;
   setQuantity: (productId: string, size: Size, quantity: number) => void;
@@ -110,7 +111,15 @@ export function CartProvider({ children }: { children: ReactNode }) {
     return {
       lines,
       count: lines.reduce((n, l) => n + l.quantity, 0),
-      total: lines.reduce((sum, l) => sum + l.product.price * l.quantity, 0),
+      total: lines.reduce(
+        (sum, line) =>
+          sum +
+          (line.product.price === null
+            ? 0
+            : line.product.price * line.quantity),
+        0,
+      ),
+      hasUnpricedItems: lines.some((line) => line.product.price === null),
       addItem: (product, size, quantity = 1) =>
         dispatch({ type: "add", productId: product.id, size, quantity }),
       removeItem: (productId, size) =>

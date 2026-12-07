@@ -10,9 +10,9 @@ export function NoticeBox() {
         </span>
       </div>
       <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-        Zero online card payment required! Add shirts to your request bag,
+        Zero online card payment required! Add products to your request bag,
         submit your delivery preference, and Davine will WhatsApp you within 24
-        hrs to verify sizes and payment.
+        hrs to verify sizes and pricing.
       </p>
     </div>
   );

@@ -1,7 +1,6 @@
 import data from "../backend/products.json";
 
-export const SIZES = ["S", "M", "L", "XL", "XXL"] as const;
-export type Size = (typeof SIZES)[number];
+export type Size = string;
 
 export type GalleryImage = {
   src: string;
@@ -13,8 +12,8 @@ export type Product = {
   description: string;
   image: string;
   category: string;
-  brand: string;
-  price: number;
+  brand: string | null;
+  price: number | null;
   sizes: Size[];
   inStock: boolean;
   note?: string;
@@ -26,9 +25,7 @@ export type Product = {
 };
 
 export function getDefaultSize(product: Product): Size | undefined {
-  return product.sizes.includes("M")
-    ? "M"
-    : SIZES.find((size) => product.sizes.includes(size));
+  return product.sizes.includes("M") ? "M" : product.sizes[0];
 }
 
 export const products = data as Product[];

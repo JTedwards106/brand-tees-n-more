@@ -1,8 +1,9 @@
-import { formatPrice } from "../../utils/formatPrice";
+import { formatEstimatedTotal } from "../../utils/formatPrice";
 
 type OrderRequestActionsProps = {
   count: number;
   total: number;
+  hasUnpricedItems: boolean;
   consent: boolean;
   onConsentChange: (consent: boolean) => void;
 };
@@ -10,6 +11,7 @@ type OrderRequestActionsProps = {
 export function OrderRequestActions({
   count,
   total,
+  hasUnpricedItems,
   consent,
   onConsentChange,
 }: OrderRequestActionsProps) {
@@ -36,20 +38,20 @@ export function OrderRequestActions({
             No payment is taken on this site.
           </p>
           <p className="font-body-sm text-body-sm text-secondary">
-            You only pay after we confirm shirt availability, size, and delivery
-            details directly with you on WhatsApp.
+            You only pay after we confirm product availability, size, and
+            delivery details directly with you on WhatsApp.
           </p>
         </div>
       </div>
       <div className="hidden items-center justify-between gap-space-md rounded-lg bg-surface-container-lowest p-space-md shadow-sm lg:flex">
         <div>
           <p className="font-body-sm text-body-sm text-secondary">
-            {count} {count === 1 ? "shirt" : "shirts"} in your request
+            {count} {count === 1 ? "item" : "items"} in your request
           </p>
           <p className="font-label-lg text-label-lg text-on-surface">
             Estimated:{" "}
             <strong className="font-price-tag text-price-tag text-primary">
-              {formatPrice(total)}
+              {formatEstimatedTotal(total, hasUnpricedItems)}
             </strong>
           </p>
         </div>

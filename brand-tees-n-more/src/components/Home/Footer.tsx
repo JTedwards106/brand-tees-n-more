@@ -16,9 +16,8 @@ export function Footer() {
               </span>
             </div>
             <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
-              Bringing crisp authentic streetwear tees and premium oversized
-              sportswear to Jamaica. Hand-selected cuts with zero checkout
-              hassle.
+              Branded shirts, dresses, shoes, and slippers for Jamaica.
+              Request-to-order with Kingston pickup and islandwide delivery.
             </p>
             <div className="mt-space-xs p-space-md rounded-lg bg-surface-container-lowest/80 border border-outline-variant/40">
               <span className="font-label-sm text-label-sm text-primary uppercase font-bold block">
@@ -36,27 +35,28 @@ export function Footer() {
             <ul className="flex flex-col gap-space-xs font-body-sm text-body-sm text-on-surface-variant">
               <li className="hover:text-primary transition-colors">
                 <a data-path="shop-tees" href="/">
-                  Nike Sportswear &amp; Club Tees
+                  Shirts
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
                 <a data-path="shop-tees" href="/">
-                  Adidas Originals Trefoil Drops
+                  Dresses
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
                 <a data-path="shop-tees" href="/">
-                  Puma Graphic Street Line
+                  Shoes
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
                 <a data-path="shop-tees" href="/">
-                  Reebok classNameic Vector Collection
+                  Slippers
                 </a>
               </li>
               <li className="hover:text-primary transition-colors">
                 <a data-path="shop-tees" href="/">
-                  Guess Triangle Logo Apparel
+                  Brands include Nike, Adidas, Converse, Puma, Reebok, Guess,
+                  HurleyX, and Nautica
                 </a>
               </li>
             </ul>

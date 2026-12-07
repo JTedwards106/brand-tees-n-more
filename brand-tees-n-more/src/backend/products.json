@@ -1,229 +1,525 @@
 [
   {
-    "id": "nike-retro-club-essential-tee",
-    "name": "Retro Club Essential Tee",
-    "description": "Nike Retro Club Essential Tee in black cotton with a vintage typography print on the front.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDS_5wFapyvYv4wjjyQeBGzZ6aqu7oT3Hzu7iv0xvJjq1d8Tjreegn2BFp0rMkgBOSgWTVn-Z_lnB78K8ok2P-O010Sczrjr28QszRYgWFuDKgViItOlVpcPitw1ZIN8IHvkT5yrv2mEp0xULG_dyy5_5fy7DcLiLVSjqX4uh64moGmbUnt719Uvm-P0dtn0iso6ay2M9-FBKESYSGyXtkHseez1qap7z7_wMysxz6dvgi1A_Z9CZD-fA",
-    "category": "T-Shirts",
-    "brand": "Nike",
-    "price": 5200,
-    "sizes": ["S", "M", "L", "XL"],
-    "inStock": true,
-    "galleryImages": [
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
-      }
-    ]
+    "id": "dresses-dkny-1",
+    "name": "DKNY Floral-Print Dress",
+    "description": "Sleeveless DKNY dress with a bold blue, teal, and yellow floral print on a dark background.",
+    "image": "/BrandTeesandMore/Dresses/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.10.08%20PM.jpeg",
+    "category": "Dresses",
+    "brand": "DKNY",
+    "price": null,
+    "sizes": [
+      "10"
+    ],
+    "inStock": true
   },
   {
-    "id": "adidas-trefoil-heavyweight-tee",
-    "name": "Trefoil Heavyweight Tee",
-    "description": "Adidas Trefoil Heavyweight Tee in forest green, authentic heavyweight cotton.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuD5E5-sg2QJy5DRLN5vPgBotB1Lp7S34yH7Pjbpz2nj4ZT1Xd-56DRkUj8tGwjvxF-rKji1Qqs9lOoFeny595QZBG1MUmS9EvtMOjpBUzVbWq2VaDyKwShkbwwxrKvt8CFLrqs3TLbqKdVQUXTB_5OVWARr4qzhJiCYGB4SVdqxe4ejWTjgyXDB52uG9AYGK-mRmWuJUCYqPNzUk2Cbetk-A1rhhhjeDgQAkSwtaaeG7r-mv7qB5FVW4g",
-    "category": "T-Shirts",
-    "brand": "Adidas",
-    "price": 4800,
-    "sizes": ["M", "L", "XL"],
-    "inStock": true,
-    "galleryImages": [
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
-      }
-    ]
+    "id": "dresses-dresses-2",
+    "name": "Shelby & Palmer White Vest Dress",
+    "description": "A sleeveless white Shelby & Palmer tailored dress with a notched lapel, double-breasted gold-tone buttons, and front pockets.",
+    "image": "/BrandTeesandMore/Dresses/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.11.32%20PM.jpeg",
+    "category": "Dresses",
+    "brand": "Shelby & Palmer",
+    "price": null,
+    "sizes": [
+      "10"
+    ],
+    "inStock": true
   },
   {
-    "id": "puma-speedcat-racing-tee",
-    "name": "Speedcat Racing Tee",
-    "description": "Puma Speedcat Racing Tee in heather grey and red with a vintage track graphic.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCaajflMD2iKy4NI2kiqX7ZfZPWlPRfEXeAyAAX8IgIJz7LpgUxdrHmyag0cTvx9fiLQE1I2fxvC_aMUbJYucXBWOrcx0Eh9-uQArI9URRS6L3T2b9vYAZy5EvT_az5FRrJOEvweEACIxbK_5B0JiBLR0nMe46mZrlQ676YVgri3Ncrqd7CSfiay7_lUtthXpILt8PnKCwrrZEM-zkQZyckvP_KRLW5N2YUSGlCnH_m_JwyiGkpnkXbfw",
-    "category": "T-Shirts",
-    "brand": "Puma",
-    "price": 4200,
-    "sizes": [],
-    "inStock": false,
-    "note": "All sizes booked for current shipment drop."
+    "id": "dresses-dresses-3",
+    "name": "Black and Ivory Botanical Sheath Dress",
+    "description": "A fitted sleeveless dress with a high-contrast black and ivory leaf print.",
+    "image": "/BrandTeesandMore/Dresses/Size%204/WhatsApp%20Image%202026-11-22%20at%205.04.20%20PM.jpeg",
+    "category": "Dresses",
+    "brand": null,
+    "price": null,
+    "sizes": [
+      "4"
+    ],
+    "inStock": true
   },
   {
-    "id": "reebok-classic-vector-logo-tee",
-    "name": "Classic Vector Logo Tee",
-    "description": "Reebok Classic Vector Logo Tee in chalk white heavy jersey cotton with a vintage navy logo on the chest.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDQ3j5-LzOJjgenRDSTU8c2FZFwLnveMx1PrR_3leNsnf-BVHUCFZvdYVK-09BQ1E-rqQaqCVyLqxseRGwP4EabEXcqTLEm47NUTE9y0XtHfa_J6VPyw5R5L6hrFhiF0N5AhZ4FfoLbus8tLQixl2FpGcSmE-2LIaxRGhbGGATu3AN_i1a3HA3BOqC7Eh-NL46udYNV4hIj5_qcdwTs-wZUxHMmUI_SGCRsRQqDlGFc5oe__jqET-2Now",
-    "category": "T-Shirts",
-    "brand": "Reebok",
-    "price": 3900,
-    "sizes": ["M", "L"],
-    "inStock": true,
-    "galleryImages": [
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
-      }
-    ]
+    "id": "dresses-en-focus-studio-1",
+    "name": "En Focus Studio Color-Block Dress",
+    "description": "A fitted cap-sleeve dress with a charcoal center panel, light side panels, and ruffle sleeve details.",
+    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.16.33%20PM%20(1).jpeg",
+    "category": "Dresses",
+    "brand": "En Focus Studio",
+    "price": null,
+    "sizes": [
+      "6"
+    ],
+    "inStock": true
   },
   {
-    "id": "guess-original-triangle-icon-tee",
-    "name": "Original Triangle Icon Tee",
-    "description": "Guess Original Triangle Icon Tee in gold yellow with the embroidered triangle patch.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCyJrU8AdVdscBxgbNZSEVv-iabdNcDXJ4HKScQZoEQDUZltuTRNwphIJz5ndBulVP0uvOnF2RR836n-sDJBGrUwD1e02bnaUAIInKlAzjPyEVliASEQPlFsDJKBPPSzjMHxIgr6k-VY7z5UiVi79GfLMDx5bTAO6lmobO7OZqTiAkXvJ9Fdai-Z7mifKe81rs9uBXfuh1dpYDw3BtGCoEHJoghs7YepNITeY_9KMxXIH2c7mNBbLm8ZQ",
-    "category": "T-Shirts",
+    "id": "dresses-shelby-palmer-1",
+    "name": "Shelby & Palmer Magenta Wrap Dress",
+    "description": "A vivid magenta wrap-style dress with flutter sleeves, a tied waist, and a flounced hem.",
+    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.16.33%20PM.jpeg",
+    "category": "Dresses",
+    "brand": "Shelby & Palmer",
+    "price": null,
+    "sizes": [
+      "6"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dresses-calvin-klein-1",
+    "name": "Calvin Klein Cobalt Draped Dress",
+    "description": "A sleeveless cobalt-blue Calvin Klein dress with soft draping across the neckline.",
+    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM%20(1).jpeg",
+    "category": "Dresses",
+    "brand": "Calvin Klein",
+    "price": null,
+    "sizes": [
+      "6"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dresses-dresses-7",
+    "name": "DKNY Red Zip-Front Dress",
+    "description": "A sleeveless red DKNY dress with an asymmetric front zipper and gold-tone hardware.",
+    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM%20(2).jpeg",
+    "category": "Dresses",
+    "brand": "DKNY",
+    "price": null,
+    "sizes": [
+      "6"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dresses-dresses-8",
+    "name": "Red Twist-Front Sheath Dress",
+    "description": "A bright red sleeveless dress with a gathered twist detail at the front.",
+    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM.jpeg",
+    "category": "Dresses",
+    "brand": null,
+    "price": null,
+    "sizes": [
+      "6"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dresses-dresses-9",
+    "name": "Mustard Sleeveless Dress",
+    "description": "A mustard-yellow sleeveless dress with a fitted bodice and softly flared skirt.",
+    "image": "/BrandTeesandMore/Dresses/Size%208/WhatsApp%20Image%202026-11-22%20at%205.20.25%20PM%20(1).jpeg",
+    "category": "Dresses",
+    "brand": null,
+    "price": null,
+    "sizes": [
+      "8"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "dresses-dresses-10",
+    "name": "Shelby & Palmer Color-Block Dress",
+    "description": "A sleeveless sheath dress with a white center panel, mustard side panels, and black piping.",
+    "image": "/BrandTeesandMore/Dresses/Size%208/WhatsApp%20Image%202026-11-22%20at%205.20.25%20PM.jpeg",
+    "category": "Dresses",
+    "brand": null,
+    "price": null,
+    "sizes": [
+      "8"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-guess-1",
+    "name": "Guess Black V-Neck Tee",
+    "description": "A simple black short-sleeve Guess V-neck tee with a small logo detail.",
+    "image": "/BrandTeesandMore/Shirts/Guess/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM%20(1).jpeg",
+    "category": "Shirts",
     "brand": "Guess",
     "price": 5800,
-    "sizes": ["L", "XL", "XXL"],
-    "inStock": true,
-    "galleryImages": [
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
-      }
-    ]
+    "sizes": [
+      "S"
+    ],
+    "inStock": true
   },
   {
-    "id": "adidas-archival-3-stripes-tee",
-    "name": "Archival 3-Stripes Tee",
-    "description": "Adidas Archival 3-Stripes Tee in navy blue and cream with a retro heritage football look.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCC2lnE4_2j5NHjQAnhSZok8Avbq7oIY-rGfqyMx3CBQ7u4eNviKNsBmBOWEQdOXKFsFYsN_QuJ4g2YrU-0HAe6qH1BWPIsnfjJJoqKV2JUNWrynQB5oFWpp5zQuqYRT5EumLJI1AgBig2eG_jluI20h8TFtRvza5hvjpebMBWt7XQG0AzOy_p9nNTxAXXjt9IqCs4IA4ETsq01QV2qxD7BvHOnAJec95HbKxwrTy7tLY3DgrM_Vhbemg",
-    "category": "T-Shirts",
-    "brand": "Adidas",
-    "price": 4900,
-    "sizes": [],
-    "inStock": false,
-    "note": "Restock coming soon. Message me to be notified."
+    "id": "shirts-guess-2",
+    "name": "Guess White V-Neck Tee",
+    "description": "A clean white short-sleeve Guess V-neck tee with a small chest logo.",
+    "image": "/BrandTeesandMore/Shirts/Guess/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM%20(2).jpeg",
+    "category": "Shirts",
+    "brand": "Guess",
+    "price": 5800,
+    "sizes": [
+      "S"
+    ],
+    "inStock": true
   },
   {
-    "id": "nike-swoosh-heavyweight-pocket-tee",
-    "name": "Swoosh Heavyweight Pocket Tee",
-    "description": "Nike Swoosh Heavyweight Pocket Tee in warm off-white sand, premium cotton.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuCZykpsUdI7CLayeD8Vg56ZLWVK5R_VdEwGPL_7-uGHM9N0wTAhN77niKyY_uTBK1CR8QWzjbqRlHXhNjfi8yVK_kc9a1-HZPhk8khrIvf6eoLNNZvQHY36nrgTZgCt3-Nhe8_Ud_KPpxjtIDAEgrfmkZP2gHR3HyGV4htN0pn0PNJ4TFPtysIyUd0nRS1KHct-sY3BeqIAG8crJVfZqLV0eX3bbFkZzMODYzjhGJL9LbhXhpuZzPhT9w",
-    "category": "T-Shirts",
-    "brand": "Nike",
-    "price": 5000,
-    "sizes": ["M", "L"],
-    "inStock": true,
-    "galleryImages": [
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
-      }
-    ]
+    "id": "shirts-guess-3",
+    "name": "Guess White Crew-Neck Tee",
+    "description": "A white short-sleeve Guess crew-neck tee with a minimal chest logo.",
+    "image": "/BrandTeesandMore/Shirts/Guess/XL/WhatsApp%20Image%202026-11-22%20at%204.57.24%20PM.jpeg",
+    "category": "Shirts",
+    "brand": "Guess",
+    "price": 5800,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
   },
   {
-    "id": "puma-retro-contrast-track-tee",
-    "name": "Retro Contrast Track Tee",
-    "description": "Puma Retro Contrast Track Tee in deep royal blue with white shoulder accents.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuB-COby8TW16cEj_ZxJLYKNdeiXcHQp8y4vj4T2RvfxPxhMN8h3YZJuj7NYX8YgYbCyCUx7IFyUpq0aePi2gaBqkhMQfnbnCka_zWwJrm81_RXASnu_MskQhvlb2DcOvfqUzPtsWulNSmNV5kF-Cw_tlx7cMXI6kWXFPTbsOjuTPYNO4kyNYhaZ3HybEr5XBEaiU1gXh0Mm50fvpDSLN6hwK2vhrYxd1TUvjDv6MzgrvZJ1nl3jlNzJJA",
-    "category": "T-Shirts",
+    "id": "shirts-hurleyx-1",
+    "name": "Hurley Blue Surf-Logo Tee",
+    "description": "A blue short-sleeve tee with a small Hurley surf logo at the chest.",
+    "image": "/BrandTeesandMore/Shirts/HurleyX/Small/WhatsApp%20Image%202026-11-16%20at%209.02.33%20AM.jpeg",
+    "category": "Shirts",
+    "brand": "HurleyX",
+    "price": null,
+    "sizes": [
+      "S"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-hurleyx-2",
+    "name": "Hurley Charcoal Tonal-Logo Tee",
+    "description": "A charcoal short-sleeve Hurley tee with a subtle tonal surf graphic across the chest.",
+    "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(2).jpeg",
+    "category": "Shirts",
+    "brand": "HurleyX",
+    "price": null,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-hurleyx-3",
+    "name": "Hurley Rust Surf-Graphic Tee",
+    "description": "A rust-colored short-sleeve Hurley tee with a contrasting surf graphic across the chest.",
+    "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(5).jpeg",
+    "category": "Shirts",
+    "brand": "HurleyX",
+    "price": null,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-hurleyx-4",
+    "name": "Hurley Heather Grey Heritage Tee",
+    "description": "A light heather-grey Hurley tee with a large tonal surf heritage graphic.",
+    "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM.jpeg",
+    "category": "Shirts",
+    "brand": "HurleyX",
+    "price": null,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-nautica-1",
+    "name": "Nautica Navy Graphic Tee",
+    "description": "A navy-blue Nautica tee with a small front graphic and larger graphic on the back.",
+    "image": "/BrandTeesandMore/Shirts/Nautica/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(2).jpeg",
+    "category": "Shirts",
+    "brand": "Nautica",
+    "price": null,
+    "sizes": [
+      "M"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-nautica-2",
+    "name": "Nautica Blue Compass-Logo Tee",
+    "description": "A bright blue short-sleeve Nautica tee with a bold white wordmark and compass logo.",
+    "image": "/BrandTeesandMore/Shirts/Nautica/Small/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM.jpeg",
+    "category": "Shirts",
+    "brand": "Nautica",
+    "price": null,
+    "sizes": [
+      "S"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-nautica-3",
+    "name": "Nautica Heather Grey Logo Tee",
+    "description": "A light heather-grey Nautica tee with a large navy back wordmark.",
+    "image": "/BrandTeesandMore/Shirts/Nautica/XL/WhatsApp%20Image%202026-11-22%20at%204.57.22%20PM.jpeg",
+    "category": "Shirts",
+    "brand": "Nautica",
+    "price": null,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-puma-1",
+    "name": "Puma Red Cat-Logo Tee",
+    "description": "A red short-sleeve Puma tee with a large black cat logo across the chest.",
+    "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.04.29%20AM.jpeg",
+    "category": "Shirts",
     "brand": "Puma",
-    "price": 4400,
-    "sizes": ["S", "M"],
-    "inStock": true,
-    "galleryImages": [
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
-      }
-    ]
+    "price": 4200,
+    "sizes": [
+      "M"
+    ],
+    "inStock": true
   },
   {
-    "id": "reebok-athletic-dept-vintage-tee",
-    "name": "Athletic Dept Vintage Tee",
-    "description": "Reebok Athletic Dept Vintage Tee in washed charcoal grey with a faded retro athletic print.",
-    "image": "https://lh3.googleusercontent.com/aida-public/AB6AXuDycSfU_8fTvHqkDuF612F9-VMhp7w-vZCjghX8SrNJ_zhcXCdGtl9pShMHT1gAf1D410QUgKUKsOUHWE2FdWZXSa3bLfBERXiitbjO-sJUZTd53hy32YIaRrHD8_gTXNOyvPT5NAx6Yuj82I9wp9romjcUyyZMo7kKfaRB7MIUMFw9B_wa2OHGEFOIjSohLM9gBRxi_pn_KFjGtMurBNC6qZgTwvmCAE5UIWKhAEydgpFu1m5fe4hL2g",
-    "category": "T-Shirts",
+    "id": "shirts-puma-2",
+    "name": "Puma Royal Blue Graphic Tee",
+    "description": "A royal-blue Puma tee with a large outlined graphic across the back.",
+    "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(1).jpeg",
+    "category": "Shirts",
+    "brand": "Puma",
+    "price": 4200,
+    "sizes": [
+      "M"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-puma-3",
+    "name": "Puma Heather Grey Wordmark Tee",
+    "description": "A heather-grey short-sleeve Puma tee with a bold white wordmark on the chest.",
+    "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.55%20AM.jpeg",
+    "category": "Shirts",
+    "brand": "Puma",
+    "price": 4200,
+    "sizes": [
+      "M"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-puma-4",
+    "name": "Puma Sky Blue Wordmark Tee",
+    "description": "A sky-blue short-sleeve Puma tee with a white chest wordmark.",
+    "image": "/BrandTeesandMore/Shirts/Puma/Small/WhatsApp%20Image%202026-11-16%20at%209.02.33%20AM%20(1).jpeg",
+    "category": "Shirts",
+    "brand": "Puma",
+    "price": 4200,
+    "sizes": [
+      "S"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-reebok-1",
+    "name": "Reebok Blue Vector-Logo Tee",
+    "description": "A bright blue Reebok tee with a large white Vector wordmark across the chest.",
+    "image": "/BrandTeesandMore/Shirts/Reebok/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(3).jpeg",
+    "category": "Shirts",
     "brand": "Reebok",
     "price": 3800,
-    "sizes": ["L", "XL"],
+    "sizes": [
+      "M",
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-reebok-2",
+    "name": "Reebok Charcoal Graphic Tee",
+    "description": "A charcoal Reebok tee with a small understated chest graphic.",
+    "image": "/BrandTeesandMore/Shirts/Reebok/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.12%20AM.jpeg",
+    "category": "Shirts",
+    "brand": "Reebok",
+    "price": 3800,
+    "sizes": [
+      "M"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-reebok-3",
+    "name": "Reebok Heather Grey Logo Tee",
+    "description": "A light heather-grey Reebok tee with a bold tonal logo across the chest.",
+    "image": "/BrandTeesandMore/Shirts/Reebok/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM.jpeg",
+    "category": "Shirts",
+    "brand": "Reebok",
+    "price": 3800,
+    "sizes": [
+      "S"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-reebok-4",
+    "name": "Reebok Black Wordmark Tee",
+    "description": "A black short-sleeve Reebok tee with a bold white chest wordmark.",
+    "image": "/BrandTeesandMore/Shirts/Reebok/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(1).jpeg",
+    "category": "Shirts",
+    "brand": "Reebok",
+    "price": 3800,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shirts-reebok-5",
+    "name": "Reebok Red Wordmark Tee",
+    "description": "A red short-sleeve Reebok tee with a black chest wordmark.",
+    "image": "/BrandTeesandMore/Shirts/Reebok/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(3).jpeg",
+    "category": "Shirts",
+    "brand": "Reebok",
+    "price": 3800,
+    "sizes": [
+      "XL"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shoes-adidas-1",
+    "name": "Adidas White and Black Stripe Sneakers",
+    "description": "White Adidas low-top sneakers with black three-stripe detailing and black trim.",
+    "image": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM%20(1).jpeg",
+    "category": "Shoes",
+    "brand": "Adidas",
+    "price": null,
+    "sizes": [
+      "9"
+    ],
     "inStock": true,
     "galleryImages": [
       {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDCHOuYAYIf6SvhKUADFr1HQQgz8orDC9-sxavj1nDOgOxoMxKYMRMHSbQaLV_iBZfyY9jbsKq0wK0vfESS5I5RbkOpYbPQMIuET5TwhVMBIs6Ux3zsNCCwxVWuQG_E7hSHTpT7Di3vg3NO6XvUlr5RLhdaycyopaGvI5zNvHOx78vfUoOKpotyt2MgfN8zJCnpfLLO_IWavGMdHeLc-JJXuIDF0wmdyyw_pETgswbg31B7elT7iGci0Q",
-        "alt": "Front view of the forest green streetwear graphic t-shirt showing detailed typography print and chest graphic on neutral background."
+        "src": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM%20(1).jpeg",
+        "alt": "White Adidas low-top sneakers with black three-stripe detailing and black trim."
       },
       {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDweMNSLJ7cMByfkDFeWW87nx3TfyUrNclydq89b61j7Jv3tpwj7AhOH6pu81FpDUqffO9_BLDBuAAMFDu7P5uy6QElCroVpNylwgej-ZihTC16wYkp19ARsu38m0iDplV52woAKLE6VllkJgCU6mAcjEyMWuCZEsGZtlawlTHaEzcZViYioF3L4yJ3p9PvrGrpxiFOpjfGSvrkW0SDE5YzIOCgFnrVYcSfOZEDnURTOzCDVFKYws7uXw",
-        "alt": "Back view of the forest green streetwear tee displaying minimalist back collar branding and boxy fit silhouette."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAMVaalYWPIvuqf5ZqdjiyyYhCfTHvjjhWRTBgUQtnL6ok76YBh9LfqxP4LyJ3jAjsO41TKtCnugoQqVsiRMOcDcPXJi3i4yz4oaUnLg-nBfTjKl0o6obD2-D8ORV7PrLxTeowyOAYOP-9tAGBKXYuFc1ABU685w4eU50a8SMg9cOE4qE6FGpKIxF4od580V4J9iYmtxodEvAjhmpKXMCGSNptP04u_f39kDPrxOcVQYDdlQnwhm6945g",
-        "alt": "Macro close-up shot of rich 240 GSM forest green combed cotton knit weave and thick durable ribbed collar texture."
-      },
-      {
-        "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuAnxQhmGux59Z490lAZARLrv4H9D2FLv7TnFA1eT7slWJC7U0BKrfsT9mF8t6t8Zx9UvsSe4Uo_L3Po2nvo80d1L_X31H5ZMe9eiwJQC9E0qln-sWbv03NccA4UXfIxtP5MOXNB8ZE8P5KvXDLQPCH9mOpSSMJbgaXi-_eXNhKFVLSNIFkx1KxwhcRe5VOwNQzq_s0VSo2S6p0P033IVPjXaN9TPgww1fTyID9tHYVVkiwmNEGWcaDfUg",
-        "alt": "Editorial lookbook photograph of a stylish Jamaican male model wearing the relaxed oversized forest green tee in tropical urban Kingston afternoon light."
+        "src": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM.jpeg",
+        "alt": "White Adidas low-top sneakers with black three-stripe detailing and black trim."
       }
     ]
+  },
+  {
+    "id": "shoes-converse-1",
+    "name": "Converse All Star Olive Low-Tops",
+    "description": "Olive canvas Converse All Star low-top sneakers with white laces and classic rubber toe caps.",
+    "image": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM%20(1).jpeg",
+    "category": "Shoes",
+    "brand": "Converse",
+    "price": null,
+    "sizes": [
+      "11"
+    ],
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM%20(1).jpeg",
+        "alt": "Olive canvas Converse All Star low-top sneakers with white laces and classic rubber toe caps."
+      },
+      {
+        "src": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM.jpeg",
+        "alt": "Olive canvas Converse All Star low-top sneakers with white laces and classic rubber toe caps."
+      }
+    ]
+  },
+  {
+    "id": "shoes-converse-3",
+    "name": "Converse All Star White High-Tops",
+    "description": "White Converse All Star high-top sneakers with red and black trim.",
+    "image": "/BrandTeesandMore/Shoes/All%20Star/Size%207/WhatsApp%20Image%202026-11-22%20at%206.16.56%20PM.jpeg",
+    "category": "Shoes",
+    "brand": "Converse",
+    "price": null,
+    "sizes": [
+      "7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shoes-nike-1",
+    "name": "Nike White Accent Sneakers",
+    "description": "White Nike low-top sneakers with dark and blue accent details.",
+    "image": "/BrandTeesandMore/Shoes/Nike/Size%207/WhatsApp%20Image%202026-11-22%20at%206.17.21%20PM.jpeg",
+    "category": "Shoes",
+    "brand": "Nike",
+    "price": null,
+    "sizes": [
+      "7"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "shoes-nike-2",
+    "name": "Nike Mauve Retro Sneakers",
+    "description": "Mauve Nike low-top sneakers with a retro panelled upper and light-colored sole.",
+    "image": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM%20(1).jpeg",
+    "category": "Shoes",
+    "brand": "Nike",
+    "price": null,
+    "sizes": [
+      "9"
+    ],
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM%20(1).jpeg",
+        "alt": "Mauve Nike low-top sneakers with a retro panelled upper and light-colored sole."
+      },
+      {
+        "src": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM.jpeg",
+        "alt": "Mauve Nike low-top sneakers with a retro panelled upper and light-colored sole."
+      }
+    ]
+  },
+  {
+    "id": "shoes-puma-1",
+    "name": "Puma Stone Suede-Look Sneakers",
+    "description": "Stone-colored Puma low-top sneakers with a textured upper, lace fastening, and gum-tone sole.",
+    "image": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.54%20PM.jpeg",
+    "category": "Shoes",
+    "brand": "Puma",
+    "price": null,
+    "sizes": [
+      "10"
+    ],
+    "inStock": true,
+    "galleryImages": [
+      {
+        "src": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.54%20PM.jpeg",
+        "alt": "Stone-colored Puma low-top sneakers with a textured upper, lace fastening, and gum-tone sole."
+      },
+      {
+        "src": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.55%20PM.jpeg",
+        "alt": "Stone-colored Puma low-top sneakers with a textured upper, lace fastening, and gum-tone sole."
+      }
+    ]
+  },
+  {
+    "id": "slippers-old-navy-1",
+    "name": "Old Navy Blue Ombre Flip-Flops",
+    "description": "Blue Old Navy thong sandals with a soft blue gradient footbed.",
+    "image": "/BrandTeesandMore/Slippers/Size%2012/WhatsApp%20Image%202026-11-22%20at%206.20.46%20PM.jpeg",
+    "category": "Slippers",
+    "brand": "Old Navy",
+    "price": null,
+    "sizes": [
+      "12",
+      "13"
+    ],
+    "inStock": true
+  },
+  {
+    "id": "slippers-slippers-2",
+    "name": "Tri-Stripe Slide Sandals",
+    "description": "Light-colored slide sandals with red, white, and blue striped straps.",
+    "image": "/BrandTeesandMore/Slippers/Size%207/WhatsApp%20Image%202026-11-22%20at%206.18.00%20PM.jpeg",
+    "category": "Slippers",
+    "brand": null,
+    "price": null,
+    "sizes": [
+      "7"
+    ],
+    "inStock": true
   }
 ]

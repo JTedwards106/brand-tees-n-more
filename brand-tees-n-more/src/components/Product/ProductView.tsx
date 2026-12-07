@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { Link } from "react-router";
 import { useCart } from "../../context/useCart";
 import type { Product, Size } from "../../data/products";
-import { formatPrice } from "../../utils/formatPrice";
+import { formatProductPrice } from "../../utils/formatPrice";
 import { Header } from "../Home/Header";
 import { ProductDetails } from "./ProductDetails";
 import { ProductGallery } from "./ProductGallery";
@@ -53,7 +53,7 @@ export function ProductView({ product }: { product: Product }) {
               className="fa-solid fa-chevron-right text-[10px] opacity-50"
               aria-hidden="true"
             />
-            <span>Shop Tees</span>
+            <span>Shop All Products</span>
             <i
               className="fa-solid fa-chevron-right text-[10px] opacity-50"
               aria-hidden="true"
@@ -102,7 +102,9 @@ export function ProductView({ product }: { product: Product }) {
                   Total estimate
                 </span>
                 <span className="font-price-tag text-price-tag text-primary-container leading-none">
-                  {formatPrice(product.price * quantity)}
+                  {formatProductPrice(
+                    product.price === null ? null : product.price * quantity,
+                  )}
                 </span>
               </div>
               <button

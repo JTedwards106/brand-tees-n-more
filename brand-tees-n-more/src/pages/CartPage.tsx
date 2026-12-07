@@ -1,9 +1,19 @@
 import { Link } from "react-router-dom";
-import { formatPrice } from "../utils/formatPrice";
+import {
+  formatEstimatedTotal,
+  formatProductPrice,
+} from "../utils/formatPrice";
 import { useCart } from "../context/useCart";
 
 export function CartPage() {
-  const { lines, count, total, setQuantity, removeItem } = useCart();
+  const {
+    lines,
+    count,
+    total,
+    hasUnpricedItems,
+    setQuantity,
+    removeItem,
+  } = useCart();
 
   return (
     <main className="min-h-screen bg-surface px-margin py-space-lg">
@@ -33,12 +43,15 @@ export function CartPage() {
                         {product.name}
                       </p>
                       <p className="font-body-sm text-body-sm text-secondary">
-                        {product.brand} · Size {size}
+                        {product.brand ? `${product.brand} · ` : ""}
+                        Size {size}
                       </p>
                     </div>
                   </div>
                   <span className="shrink-0 font-label-md text-label-md font-semibold text-on-surface sm:hidden">
-                    {formatPrice(product.price * quantity)}
+                    {formatProductPrice(
+                      product.price === null ? null : product.price * quantity,
+                    )}
                   </span>
                 </div>
                 <div className="flex items-center justify-between gap-space-sm sm:shrink-0">
@@ -75,7 +88,9 @@ export function CartPage() {
                     </button>
                   </div>
                   <span className="hidden shrink-0 font-label-md text-label-md font-semibold text-on-surface sm:inline">
-                    {formatPrice(product.price * quantity)}
+                    {formatProductPrice(
+                      product.price === null ? null : product.price * quantity,
+                    )}
                   </span>
                   <button
                     type="button"
@@ -94,9 +109,14 @@ export function CartPage() {
                 Estimated total
               </span>
               <span className="font-price-tag text-price-tag text-primary">
-                {formatPrice(total)}
+                {formatEstimatedTotal(total, hasUnpricedItems)}
               </span>
             </div>
+            {hasUnpricedItems && (
+              <p className="text-right font-body-sm text-body-sm text-on-surface-variant">
+                Items marked “Price on request” are not included in this total.
+              </p>
+            )}
           </section>
         )}
         <div className="mt-space-lg flex flex-wrap items-center gap-space-md">
@@ -117,7 +137,7 @@ export function CartPage() {
         </div>
         {lines.length === 0 && (
           <p className="mt-space-lg rounded-lg bg-surface-container-low p-space-md font-body-md text-body-md text-on-surface-variant">
-            Your request bag is empty. Browse the tees and add items to see them
+            Your request bag is empty. Browse products and add items to see them
             here.
           </p>
         )}

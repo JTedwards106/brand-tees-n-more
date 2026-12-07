@@ -6,13 +6,16 @@ type ProductGalleryProps = {
 };
 
 export function ProductGallery({ product }: ProductGalleryProps) {
-  // Fall back to the main image if a shirt has no gallery yet
   const images = product.galleryImages?.length
     ? product.galleryImages
     : [{ src: product.image, alt: product.description }];
 
   const [activeImageIndex, setActiveImageIndex] = useState(0);
   const activeImage = images[activeImageIndex];
+  const showPrevious = () =>
+    setActiveImageIndex((index) => (index - 1 + images.length) % images.length);
+  const showNext = () =>
+    setActiveImageIndex((index) => (index + 1) % images.length);
 
   return (
     <section className="mt-space-md lg:mt-0">
@@ -22,9 +25,31 @@ export function ProductGallery({ product }: ProductGalleryProps) {
           className="w-full h-full object-cover transition-opacity duration-300"
           src={activeImage.src}
         />
-        <span className="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm tracking-wider uppercase lg:hidden">
-          {product.brand}
-        </span>
+        {product.brand && (
+          <span className="absolute top-3 left-3 bg-inverse-surface/85 backdrop-blur-md text-inverse-on-surface px-3 py-1 rounded-full font-label-sm text-label-sm tracking-wider uppercase lg:hidden">
+            {product.brand}
+          </span>
+        )}
+        {images.length > 1 && (
+          <>
+            <button
+              aria-label="Show previous photo"
+              className="absolute left-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-surface-container-lowest/90 text-on-surface shadow-md transition hover:bg-surface-container-lowest"
+              onClick={showPrevious}
+              type="button"
+            >
+              <i className="fa-solid fa-chevron-left" aria-hidden="true" />
+            </button>
+            <button
+              aria-label="Show next photo"
+              className="absolute right-3 top-1/2 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-surface-container-lowest/90 text-on-surface shadow-md transition hover:bg-surface-container-lowest"
+              onClick={showNext}
+              type="button"
+            >
+              <i className="fa-solid fa-chevron-right" aria-hidden="true" />
+            </button>
+          </>
+        )}
         <div className="absolute bottom-3 right-3 bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1 rounded-full text-on-surface flex items-center gap-1 shadow-sm">
           <span className="text-[16px] text-primary">
             <i className="fa-solid fa-camera" aria-hidden="true"></i>
