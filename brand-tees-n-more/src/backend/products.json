@@ -6,10 +6,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.10.08%20PM.jpeg",
     "category": "Dresses",
     "brand": "DKNY",
-    "price": null,
-    "sizes": [
-      "10"
-    ],
+    "price": 5000,
+    "sizes": ["10"],
     "inStock": true
   },
   {
@@ -19,10 +17,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.11.32%20PM.jpeg",
     "category": "Dresses",
     "brand": "Shelby & Palmer",
-    "price": null,
-    "sizes": [
-      "10"
-    ],
+    "price": 6500,
+    "sizes": ["10"],
     "inStock": true
   },
   {
@@ -32,10 +28,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%204/WhatsApp%20Image%202026-11-22%20at%205.04.20%20PM.jpeg",
     "category": "Dresses",
     "brand": null,
-    "price": null,
-    "sizes": [
-      "4"
-    ],
+    "price": 4000,
+    "sizes": ["4"],
     "inStock": true
   },
   {
@@ -45,10 +39,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.16.33%20PM%20(1).jpeg",
     "category": "Dresses",
     "brand": "En Focus Studio",
-    "price": null,
-    "sizes": [
-      "6"
-    ],
+    "price": 4000,
+    "sizes": ["6"],
     "inStock": true
   },
   {
@@ -58,10 +50,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.16.33%20PM.jpeg",
     "category": "Dresses",
     "brand": "Shelby & Palmer",
-    "price": null,
-    "sizes": [
-      "6"
-    ],
+    "price": 4000,
+    "sizes": ["6"],
     "inStock": true
   },
   {
@@ -71,10 +61,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM%20(1).jpeg",
     "category": "Dresses",
     "brand": "Calvin Klein",
-    "price": null,
-    "sizes": [
-      "6"
-    ],
+    "price": 5000,
+    "sizes": ["6"],
     "inStock": true
   },
   {
@@ -84,10 +72,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM%20(2).jpeg",
     "category": "Dresses",
     "brand": "DKNY",
-    "price": null,
-    "sizes": [
-      "6"
-    ],
+    "price": 5000,
+    "sizes": ["6"],
     "inStock": true
   },
   {
@@ -97,10 +83,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM.jpeg",
     "category": "Dresses",
     "brand": null,
-    "price": null,
-    "sizes": [
-      "6"
-    ],
+    "price": 5000,
+    "sizes": ["6"],
     "inStock": true
   },
   {
@@ -110,10 +94,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%208/WhatsApp%20Image%202026-11-22%20at%205.20.25%20PM%20(1).jpeg",
     "category": "Dresses",
     "brand": null,
-    "price": null,
-    "sizes": [
-      "8"
-    ],
+    "price": 4500,
+    "sizes": ["8"],
     "inStock": true
   },
   {
@@ -123,10 +105,8 @@
     "image": "/BrandTeesandMore/Dresses/Size%208/WhatsApp%20Image%202026-11-22%20at%205.20.25%20PM.jpeg",
     "category": "Dresses",
     "brand": null,
-    "price": null,
-    "sizes": [
-      "8"
-    ],
+    "price": 4500,
+    "sizes": ["8"],
     "inStock": true
   },
   {
@@ -136,10 +116,8 @@
     "image": "/BrandTeesandMore/Shirts/Guess/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM%20(1).jpeg",
     "category": "Shirts",
     "brand": "Guess",
-    "price": 5800,
-    "sizes": [
-      "S"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -149,10 +127,8 @@
     "image": "/BrandTeesandMore/Shirts/Guess/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM%20(2).jpeg",
     "category": "Shirts",
     "brand": "Guess",
-    "price": 5800,
-    "sizes": [
-      "S"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -162,10 +138,8 @@
     "image": "/BrandTeesandMore/Shirts/Guess/XL/WhatsApp%20Image%202026-11-22%20at%204.57.24%20PM.jpeg",
     "category": "Shirts",
     "brand": "Guess",
-    "price": 5800,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -175,10 +149,8 @@
     "image": "/BrandTeesandMore/Shirts/HurleyX/Small/WhatsApp%20Image%202026-11-16%20at%209.02.33%20AM.jpeg",
     "category": "Shirts",
     "brand": "HurleyX",
-    "price": null,
-    "sizes": [
-      "S"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -188,10 +160,8 @@
     "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(2).jpeg",
     "category": "Shirts",
     "brand": "HurleyX",
-    "price": null,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -201,10 +171,8 @@
     "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(5).jpeg",
     "category": "Shirts",
     "brand": "HurleyX",
-    "price": null,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -214,10 +182,8 @@
     "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM.jpeg",
     "category": "Shirts",
     "brand": "HurleyX",
-    "price": null,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -227,10 +193,8 @@
     "image": "/BrandTeesandMore/Shirts/Nautica/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(2).jpeg",
     "category": "Shirts",
     "brand": "Nautica",
-    "price": null,
-    "sizes": [
-      "M"
-    ],
+    "price": 2500,
+    "sizes": ["M"],
     "inStock": true
   },
   {
@@ -240,10 +204,8 @@
     "image": "/BrandTeesandMore/Shirts/Nautica/Small/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM.jpeg",
     "category": "Shirts",
     "brand": "Nautica",
-    "price": null,
-    "sizes": [
-      "S"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -253,10 +215,8 @@
     "image": "/BrandTeesandMore/Shirts/Nautica/XL/WhatsApp%20Image%202026-11-22%20at%204.57.22%20PM.jpeg",
     "category": "Shirts",
     "brand": "Nautica",
-    "price": null,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -266,10 +226,8 @@
     "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.04.29%20AM.jpeg",
     "category": "Shirts",
     "brand": "Puma",
-    "price": 4200,
-    "sizes": [
-      "M"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -279,10 +237,8 @@
     "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(1).jpeg",
     "category": "Shirts",
     "brand": "Puma",
-    "price": 4200,
-    "sizes": [
-      "M"
-    ],
+    "price": 2500,
+    "sizes": ["M"],
     "inStock": true
   },
   {
@@ -292,10 +248,8 @@
     "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.55%20AM.jpeg",
     "category": "Shirts",
     "brand": "Puma",
-    "price": 4200,
-    "sizes": [
-      "M"
-    ],
+    "price": 2500,
+    "sizes": ["M"],
     "inStock": true
   },
   {
@@ -305,10 +259,8 @@
     "image": "/BrandTeesandMore/Shirts/Puma/Small/WhatsApp%20Image%202026-11-16%20at%209.02.33%20AM%20(1).jpeg",
     "category": "Shirts",
     "brand": "Puma",
-    "price": 4200,
-    "sizes": [
-      "S"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -318,11 +270,8 @@
     "image": "/BrandTeesandMore/Shirts/Reebok/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(3).jpeg",
     "category": "Shirts",
     "brand": "Reebok",
-    "price": 3800,
-    "sizes": [
-      "M",
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["M", "XL"],
     "inStock": true
   },
   {
@@ -332,10 +281,8 @@
     "image": "/BrandTeesandMore/Shirts/Reebok/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.12%20AM.jpeg",
     "category": "Shirts",
     "brand": "Reebok",
-    "price": 3800,
-    "sizes": [
-      "M"
-    ],
+    "price": 2500,
+    "sizes": ["M"],
     "inStock": true
   },
   {
@@ -345,10 +292,8 @@
     "image": "/BrandTeesandMore/Shirts/Reebok/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM.jpeg",
     "category": "Shirts",
     "brand": "Reebok",
-    "price": 3800,
-    "sizes": [
-      "S"
-    ],
+    "price": 2500,
+    "sizes": ["S"],
     "inStock": true
   },
   {
@@ -358,10 +303,8 @@
     "image": "/BrandTeesandMore/Shirts/Reebok/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(1).jpeg",
     "category": "Shirts",
     "brand": "Reebok",
-    "price": 3800,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -371,10 +314,8 @@
     "image": "/BrandTeesandMore/Shirts/Reebok/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(3).jpeg",
     "category": "Shirts",
     "brand": "Reebok",
-    "price": 3800,
-    "sizes": [
-      "XL"
-    ],
+    "price": 2500,
+    "sizes": ["XL"],
     "inStock": true
   },
   {
@@ -384,10 +325,8 @@
     "image": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM%20(1).jpeg",
     "category": "Shoes",
     "brand": "Adidas",
-    "price": null,
-    "sizes": [
-      "9"
-    ],
+    "price": 7500,
+    "sizes": ["9"],
     "inStock": true,
     "galleryImages": [
       {
@@ -407,10 +346,8 @@
     "image": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM%20(1).jpeg",
     "category": "Shoes",
     "brand": "Converse",
-    "price": null,
-    "sizes": [
-      "11"
-    ],
+    "price": 7500,
+    "sizes": ["11"],
     "inStock": true,
     "galleryImages": [
       {
@@ -430,10 +367,8 @@
     "image": "/BrandTeesandMore/Shoes/All%20Star/Size%207/WhatsApp%20Image%202026-11-22%20at%206.16.56%20PM.jpeg",
     "category": "Shoes",
     "brand": "Converse",
-    "price": null,
-    "sizes": [
-      "7"
-    ],
+    "price": 7500,
+    "sizes": ["7"],
     "inStock": true
   },
   {
@@ -443,10 +378,8 @@
     "image": "/BrandTeesandMore/Shoes/Nike/Size%207/WhatsApp%20Image%202026-11-22%20at%206.17.21%20PM.jpeg",
     "category": "Shoes",
     "brand": "Nike",
-    "price": null,
-    "sizes": [
-      "7"
-    ],
+    "price": 7500,
+    "sizes": ["7"],
     "inStock": true
   },
   {
@@ -456,10 +389,8 @@
     "image": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM%20(1).jpeg",
     "category": "Shoes",
     "brand": "Nike",
-    "price": null,
-    "sizes": [
-      "9"
-    ],
+    "price": 7500,
+    "sizes": ["9"],
     "inStock": true,
     "galleryImages": [
       {
@@ -479,10 +410,8 @@
     "image": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.54%20PM.jpeg",
     "category": "Shoes",
     "brand": "Puma",
-    "price": null,
-    "sizes": [
-      "10"
-    ],
+    "price": 7500,
+    "sizes": ["10"],
     "inStock": true,
     "galleryImages": [
       {
@@ -502,11 +431,8 @@
     "image": "/BrandTeesandMore/Slippers/Size%2012/WhatsApp%20Image%202026-11-22%20at%206.20.46%20PM.jpeg",
     "category": "Slippers",
     "brand": "Old Navy",
-    "price": null,
-    "sizes": [
-      "12",
-      "13"
-    ],
+    "price": 800,
+    "sizes": ["12", "13"],
     "inStock": true
   },
   {
@@ -516,10 +442,8 @@
     "image": "/BrandTeesandMore/Slippers/Size%207/WhatsApp%20Image%202026-11-22%20at%206.18.00%20PM.jpeg",
     "category": "Slippers",
     "brand": null,
-    "price": null,
-    "sizes": [
-      "7"
-    ],
+    "price": 2500,
+    "sizes": ["7"],
     "inStock": true
   }
 ]

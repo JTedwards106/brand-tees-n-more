@@ -25,7 +25,7 @@ export function ProductHeader() {
           <a
             aria-label="Chat on WhatsApp"
             className="flex items-center justify-center gap-space-xs bg-[#25D366] text-white px-space-sm sm:px-space-md py-space-sm rounded-full font-label-md text-label-md shadow-sm hover:opacity-95 transition-all"
-            href="https://wa.me/18765558337"
+            href="https://wa.me/18765274609"
             rel="noopener noreferrer"
             target="_blank"
           >

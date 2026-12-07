@@ -11,7 +11,7 @@ import {
   formatProductPrice,
 } from "../utils/formatPrice";
 
-const WHATSAPP_NUMBER = "18764171110";
+const WHATSAPP_NUMBER = "18765274609";
 
 export function OrderRequestPage() {
   const { lines, count, total, hasUnpricedItems } = useCart();

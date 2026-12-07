@@ -178,25 +178,6 @@ export function ProductDetails({
         </button>
       </div>
 
-      <div className="bg-surface-container-high rounded-lg p-space-md shadow-sm flex items-start gap-space-sm">
-        <div className="w-9 h-9 rounded-full bg-primary-container/20 text-on-primary-container flex items-center justify-center shrink-0">
-          <i className="fa-solid fa-truck-fast" aria-hidden="true"></i>
-        </div>
-        <div className="flex flex-col min-w-0">
-          <span className="font-label-lg text-label-lg text-on-surface">
-            Pickup &amp; delivery
-          </span>
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mt-1 text-on-surface-variant font-body-sm text-body-sm">
-            <span className="flex items-center gap-1 font-semibold text-primary">
-              <i className="fa-solid fa-location-dot" aria-hidden="true"></i>
-              Kingston pickup (free)
-            </span>
-            <span className="text-outline-variant">•</span>
-            <span>Islandwide delivery via Knutsford (~$800 JMD)</span>
-          </div>
-        </div>
-      </div>
-
       <div className="rounded-lg bg-[#FFF8E7] p-space-md shadow-sm flex items-start gap-space-sm">
         <span className="text-[20px] text-tertiary shrink-0 mt-0.5">
           <i className="fa-solid fa-shield-halved" aria-hidden="true"></i>

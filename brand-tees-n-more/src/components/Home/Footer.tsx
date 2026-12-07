@@ -17,16 +17,8 @@ export function Footer() {
             </div>
             <p className="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
               Branded shirts, dresses, shoes, and slippers for Jamaica.
-              Request-to-order with Kingston pickup and islandwide delivery.
+              Request-to-order anything in our catalog.
             </p>
-            <div className="mt-space-xs p-space-md rounded-lg bg-surface-container-lowest/80 border border-outline-variant/40">
-              <span className="font-label-sm text-label-sm text-primary uppercase font-bold block">
-                Kingston Pickup Hub
-              </span>
-              <span className="font-body-sm text-body-sm text-on-surface">
-                Shop 4B, Constant Spring Road, Kingston 10
-              </span>
-            </div>
           </div>
           <div className="flex flex-col gap-space-xs">
             <h4 className="font-headline-sm text-headline-sm text-on-surface mb-space-xs">
@@ -72,9 +64,9 @@ export function Footer() {
                 </span>
                 <a
                   className="hover:text-primary transition-colors"
-                  href="https://wa.me/18765558337"
+                  href="https://wa.me/18765274609"
                 >
-                  WhatsApp +1 (876) 555-8337
+                  WhatsApp +1 (876) 527-4609
                 </a>
               </li>
               <li className="flex items-center gap-space-xs">
@@ -94,7 +86,7 @@ export function Footer() {
                 <span className="text-primary text-base">
                   <i className="fa-solid fa-phone"></i>
                 </span>
-                <span>Direct: +1 (876) 555-8337</span>
+                <span>Direct: +1 (876) 527-4609</span>
               </li>
               <li className="flex items-center gap-space-xs">
                 <span className="text-primary text-base">
@@ -109,7 +101,7 @@ export function Footer() {
       <div className="w-full bg-inverse-surface py-space-sm px-margin-desktop text-center">
         <p className="font-label-sm text-label-sm text-inverse-on-surface tracking-wide">
           Strictly Request-to-Order • No online cards required • Payment and
-          delivery confirmed directly with Dave via WhatsApp.
+          delivery confirmed directly with Davine via WhatsApp.
         </p>
       </div>
     </>
