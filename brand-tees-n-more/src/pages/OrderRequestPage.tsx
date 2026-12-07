@@ -6,10 +6,7 @@ import { OrderRequestActions } from "../components/Order/OrderRequestActions";
 import { OrderStickySubmit } from "../components/Order/OrderStickySubmit";
 import { OrderSummary } from "../components/Order/OrderSummary";
 import { useCart } from "../context/useCart";
-import {
-  formatEstimatedTotal,
-  formatProductPrice,
-} from "../utils/formatPrice";
+import { formatEstimatedTotal, formatProductPrice } from "../utils/formatPrice";
 
 const WHATSAPP_NUMBER = "18765274609";
 
@@ -48,7 +45,7 @@ export function OrderRequestPage() {
       })
       .join("\n\n--------------------\n\n");
     const message = [
-      "Hello Dave! I'd like to send an order request for Brand Tees n more.",
+      "Hello Davine! I'd like to send an order request for Brand Tees n more.",
       "",
       itemDetails,
       "",
@@ -132,7 +129,7 @@ export function OrderRequestPage() {
             </div>
             <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-surface-container px-space-sm py-1 font-label-sm text-label-sm text-secondary">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
-              Direct with Dave
+              Direct with Davine
             </span>
           </div>
 

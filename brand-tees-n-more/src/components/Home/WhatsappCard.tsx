@@ -2,7 +2,7 @@ export function WhatsappCard() {
   return (
     <a
       className="p-space-md rounded-lg bg-surface-container-lowest shadow-sm hover:shadow-md transition-shadow flex items-center gap-space-md group"
-      href="https://wa.me/18765274609?text=Hi%20Dave,%20I%20have%20a%20question%20about%20sizing%20on%20Brand%20Tees"
+      href="https://wa.me/18765274609?text=Hi%20Davine,%20I%20have%20a%20question%20about%20sizing%20on%20Brand%20Tees"
       rel="noopener noreferrer"
       target="_blank"
     >

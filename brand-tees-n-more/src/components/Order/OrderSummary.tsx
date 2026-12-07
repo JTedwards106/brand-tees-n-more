@@ -109,8 +109,11 @@ export function OrderSummary({
           </p>
         )}
         <p className="mt-2 flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant">
-          <i className="fa-solid fa-truck-fast text-tertiary" aria-hidden="true" />
-          Delivery fee, if any, will be confirmed by Dave.
+          <i
+            className="fa-solid fa-truck-fast text-tertiary"
+            aria-hidden="true"
+          />
+          Delivery fee, if any, will be confirmed by Davine.
         </p>
       </div>
     </section>

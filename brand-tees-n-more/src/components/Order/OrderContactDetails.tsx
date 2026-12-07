@@ -78,7 +78,7 @@ export function OrderContactDetails({
             />
           </div>
           <p className="font-body-sm text-body-sm text-secondary">
-            Dave will message you here to confirm size and availability.
+            Davine will message you here to confirm size and availability.
           </p>
         </div>
 
