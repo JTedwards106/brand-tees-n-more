@@ -3,338 +3,399 @@
     "id": "dresses-dkny-1",
     "name": "DKNY Floral-Print Dress",
     "description": "Sleeveless DKNY dress with a bold blue, teal, and yellow floral print on a dark background.",
-    "image": "/BrandTeesandMore/Dresses/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.10.08%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-10-08-pm.webp",
     "category": "Dresses",
     "brand": "DKNY",
     "price": 5000,
-    "sizes": ["10"],
+    "sizes": [
+      "10"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-dresses-2",
     "name": "Shelby & Palmer White Vest Dress",
     "description": "A sleeveless white Shelby & Palmer tailored dress with a notched lapel, double-breasted gold-tone buttons, and front pockets.",
-    "image": "/BrandTeesandMore/Dresses/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.11.32%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-11-32-pm.webp",
     "category": "Dresses",
     "brand": "Shelby & Palmer",
     "price": 6500,
-    "sizes": ["10"],
+    "sizes": [
+      "10"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-dresses-3",
     "name": "Black and Ivory Botanical Sheath Dress",
     "description": "A fitted sleeveless dress with a high-contrast black and ivory leaf print.",
-    "image": "/BrandTeesandMore/Dresses/Size%204/WhatsApp%20Image%202026-11-22%20at%205.04.20%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-04-20-pm.webp",
     "category": "Dresses",
     "brand": null,
     "price": 4000,
-    "sizes": ["4"],
+    "sizes": [
+      "4"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-en-focus-studio-1",
     "name": "En Focus Studio Color-Block Dress",
     "description": "A fitted cap-sleeve dress with a charcoal center panel, light side panels, and ruffle sleeve details.",
-    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.16.33%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-16-33-pm-1.webp",
     "category": "Dresses",
     "brand": "En Focus Studio",
     "price": 4000,
-    "sizes": ["6"],
+    "sizes": [
+      "6"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-shelby-palmer-1",
     "name": "Shelby & Palmer Magenta Wrap Dress",
     "description": "A vivid magenta wrap-style dress with flutter sleeves, a tied waist, and a flounced hem.",
-    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.16.33%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-16-33-pm.webp",
     "category": "Dresses",
     "brand": "Shelby & Palmer",
     "price": 4000,
-    "sizes": ["6"],
+    "sizes": [
+      "6"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-calvin-klein-1",
     "name": "Calvin Klein Cobalt Draped Dress",
     "description": "A sleeveless cobalt-blue Calvin Klein dress with soft draping across the neckline.",
-    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-19-29-pm-1.webp",
     "category": "Dresses",
     "brand": "Calvin Klein",
     "price": 5000,
-    "sizes": ["6"],
+    "sizes": [
+      "6"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-dresses-7",
     "name": "DKNY Red Zip-Front Dress",
     "description": "A sleeveless red DKNY dress with an asymmetric front zipper and gold-tone hardware.",
-    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM%20(2).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-19-29-pm-2.webp",
     "category": "Dresses",
     "brand": "DKNY",
     "price": 5000,
-    "sizes": ["6"],
+    "sizes": [
+      "6"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-dresses-8",
     "name": "Red Twist-Front Sheath Dress",
     "description": "A bright red sleeveless dress with a gathered twist detail at the front.",
-    "image": "/BrandTeesandMore/Dresses/Size%206/WhatsApp%20Image%202026-11-22%20at%205.19.29%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-19-29-pm.webp",
     "category": "Dresses",
     "brand": null,
     "price": 5000,
-    "sizes": ["6"],
+    "sizes": [
+      "6"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-dresses-9",
     "name": "Mustard Sleeveless Dress",
     "description": "A mustard-yellow sleeveless dress with a fitted bodice and softly flared skirt.",
-    "image": "/BrandTeesandMore/Dresses/Size%208/WhatsApp%20Image%202026-11-22%20at%205.20.25%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-20-25-pm-1.webp",
     "category": "Dresses",
     "brand": null,
     "price": 4500,
-    "sizes": ["8"],
+    "sizes": [
+      "8"
+    ],
     "inStock": true
   },
   {
     "id": "dresses-dresses-10",
     "name": "Shelby & Palmer Color-Block Dress",
     "description": "A sleeveless sheath dress with a white center panel, mustard side panels, and black piping.",
-    "image": "/BrandTeesandMore/Dresses/Size%208/WhatsApp%20Image%202026-11-22%20at%205.20.25%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-5-20-25-pm.webp",
     "category": "Dresses",
     "brand": null,
     "price": 4500,
-    "sizes": ["8"],
+    "sizes": [
+      "8"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-guess-1",
     "name": "Guess Black V-Neck Tee",
     "description": "A simple black short-sleeve Guess V-neck tee with a small logo detail.",
-    "image": "/BrandTeesandMore/Shirts/Guess/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-02-34-am-1.webp",
     "category": "Shirts",
     "brand": "Guess",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-guess-2",
     "name": "Guess White V-Neck Tee",
     "description": "A clean white short-sleeve Guess V-neck tee with a small chest logo.",
-    "image": "/BrandTeesandMore/Shirts/Guess/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM%20(2).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-02-34-am-2.webp",
     "category": "Shirts",
     "brand": "Guess",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-guess-3",
     "name": "Guess White Crew-Neck Tee",
     "description": "A white short-sleeve Guess crew-neck tee with a minimal chest logo.",
-    "image": "/BrandTeesandMore/Shirts/Guess/XL/WhatsApp%20Image%202026-11-22%20at%204.57.24%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-24-pm.webp",
     "category": "Shirts",
     "brand": "Guess",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-hurleyx-1",
     "name": "Hurley Blue Surf-Logo Tee",
     "description": "A blue short-sleeve tee with a small Hurley surf logo at the chest.",
-    "image": "/BrandTeesandMore/Shirts/HurleyX/Small/WhatsApp%20Image%202026-11-16%20at%209.02.33%20AM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-02-33-am.webp",
     "category": "Shirts",
     "brand": "HurleyX",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-hurleyx-2",
     "name": "Hurley Charcoal Tonal-Logo Tee",
     "description": "A charcoal short-sleeve Hurley tee with a subtle tonal surf graphic across the chest.",
-    "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(2).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-23-pm-2.webp",
     "category": "Shirts",
     "brand": "HurleyX",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-hurleyx-3",
     "name": "Hurley Rust Surf-Graphic Tee",
     "description": "A rust-colored short-sleeve Hurley tee with a contrasting surf graphic across the chest.",
-    "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(5).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-23-pm-5.webp",
     "category": "Shirts",
     "brand": "HurleyX",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-hurleyx-4",
     "name": "Hurley Heather Grey Heritage Tee",
     "description": "A light heather-grey Hurley tee with a large tonal surf heritage graphic.",
-    "image": "/BrandTeesandMore/Shirts/HurleyX/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-23-pm.webp",
     "category": "Shirts",
     "brand": "HurleyX",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-nautica-1",
     "name": "Nautica Navy Graphic Tee",
     "description": "A navy-blue Nautica tee with a small front graphic and larger graphic on the back.",
-    "image": "/BrandTeesandMore/Shirts/Nautica/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(2).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-09-11-am-2.webp",
     "category": "Shirts",
     "brand": "Nautica",
     "price": 2500,
-    "sizes": ["M"],
+    "sizes": [
+      "M"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-nautica-2",
     "name": "Nautica Blue Compass-Logo Tee",
     "description": "A bright blue short-sleeve Nautica tee with a bold white wordmark and compass logo.",
-    "image": "/BrandTeesandMore/Shirts/Nautica/Small/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-09-11-am.webp",
     "category": "Shirts",
     "brand": "Nautica",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-nautica-3",
     "name": "Nautica Heather Grey Logo Tee",
     "description": "A light heather-grey Nautica tee with a large navy back wordmark.",
-    "image": "/BrandTeesandMore/Shirts/Nautica/XL/WhatsApp%20Image%202026-11-22%20at%204.57.22%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-22-pm.webp",
     "category": "Shirts",
     "brand": "Nautica",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-puma-1",
     "name": "Puma Red Cat-Logo Tee",
     "description": "A red short-sleeve Puma tee with a large black cat logo across the chest.",
-    "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.04.29%20AM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-04-29-am.webp",
     "category": "Shirts",
     "brand": "Puma",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-puma-2",
     "name": "Puma Royal Blue Graphic Tee",
     "description": "A royal-blue Puma tee with a large outlined graphic across the back.",
-    "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-09-11-am-1.webp",
     "category": "Shirts",
     "brand": "Puma",
     "price": 2500,
-    "sizes": ["M"],
+    "sizes": [
+      "M"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-puma-3",
     "name": "Puma Heather Grey Wordmark Tee",
     "description": "A heather-grey short-sleeve Puma tee with a bold white wordmark on the chest.",
-    "image": "/BrandTeesandMore/Shirts/Puma/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.55%20AM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-09-55-am.webp",
     "category": "Shirts",
     "brand": "Puma",
     "price": 2500,
-    "sizes": ["M"],
+    "sizes": [
+      "M"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-puma-4",
     "name": "Puma Sky Blue Wordmark Tee",
     "description": "A sky-blue short-sleeve Puma tee with a white chest wordmark.",
-    "image": "/BrandTeesandMore/Shirts/Puma/Small/WhatsApp%20Image%202026-11-16%20at%209.02.33%20AM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-02-33-am-1.webp",
     "category": "Shirts",
     "brand": "Puma",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-reebok-1",
     "name": "Reebok Blue Vector-Logo Tee",
     "description": "A bright blue Reebok tee with a large white Vector wordmark across the chest.",
-    "image": "/BrandTeesandMore/Shirts/Reebok/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.11%20AM%20(3).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-09-11-am-3.webp",
     "category": "Shirts",
     "brand": "Reebok",
     "price": 2500,
-    "sizes": ["M", "XL"],
+    "sizes": [
+      "M",
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-reebok-2",
     "name": "Reebok Charcoal Graphic Tee",
     "description": "A charcoal Reebok tee with a small understated chest graphic.",
-    "image": "/BrandTeesandMore/Shirts/Reebok/Medium/WhatsApp%20Image%202026-11-16%20at%209.09.12%20AM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-09-12-am.webp",
     "category": "Shirts",
     "brand": "Reebok",
     "price": 2500,
-    "sizes": ["M"],
+    "sizes": [
+      "M"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-reebok-3",
     "name": "Reebok Heather Grey Logo Tee",
     "description": "A light heather-grey Reebok tee with a bold tonal logo across the chest.",
-    "image": "/BrandTeesandMore/Shirts/Reebok/Small/WhatsApp%20Image%202026-11-16%20at%209.02.34%20AM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-16-at-9-02-34-am.webp",
     "category": "Shirts",
     "brand": "Reebok",
     "price": 2500,
-    "sizes": ["S"],
+    "sizes": [
+      "S"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-reebok-4",
     "name": "Reebok Black Wordmark Tee",
     "description": "A black short-sleeve Reebok tee with a bold white chest wordmark.",
-    "image": "/BrandTeesandMore/Shirts/Reebok/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-23-pm-1.webp",
     "category": "Shirts",
     "brand": "Reebok",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shirts-reebok-5",
     "name": "Reebok Red Wordmark Tee",
     "description": "A red short-sleeve Reebok tee with a black chest wordmark.",
-    "image": "/BrandTeesandMore/Shirts/Reebok/XL/WhatsApp%20Image%202026-11-22%20at%204.57.23%20PM%20(3).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-4-57-23-pm-3.webp",
     "category": "Shirts",
     "brand": "Reebok",
     "price": 2500,
-    "sizes": ["XL"],
+    "sizes": [
+      "XL"
+    ],
     "inStock": true
   },
   {
     "id": "shoes-adidas-1",
     "name": "Adidas White and Black Stripe Sneakers",
     "description": "White Adidas low-top sneakers with black three-stripe detailing and black trim.",
-    "image": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-14-14-pm-1.webp",
     "category": "Shoes",
     "brand": "Adidas",
     "price": 7500,
-    "sizes": ["9"],
+    "sizes": [
+      "9"
+    ],
     "inStock": true,
     "galleryImages": [
       {
-        "src": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM%20(1).jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-14-14-pm-1.webp",
         "alt": "White Adidas low-top sneakers with black three-stripe detailing and black trim."
       },
       {
-        "src": "/BrandTeesandMore/Shoes/Adiddas/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.14%20PM.jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-14-14-pm.webp",
         "alt": "White Adidas low-top sneakers with black three-stripe detailing and black trim."
       }
     ]
@@ -343,19 +404,21 @@
     "id": "shoes-converse-1",
     "name": "Converse All Star Olive Low-Tops",
     "description": "Olive canvas Converse All Star low-top sneakers with white laces and classic rubber toe caps.",
-    "image": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-19-14-pm-1.webp",
     "category": "Shoes",
     "brand": "Converse",
     "price": 7500,
-    "sizes": ["11"],
+    "sizes": [
+      "11"
+    ],
     "inStock": true,
     "galleryImages": [
       {
-        "src": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM%20(1).jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-19-14-pm-1.webp",
         "alt": "Olive canvas Converse All Star low-top sneakers with white laces and classic rubber toe caps."
       },
       {
-        "src": "/BrandTeesandMore/Shoes/All%20Star/Size%2011/WhatsApp%20Image%202026-11-22%20at%206.19.14%20PM.jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-19-14-pm.webp",
         "alt": "Olive canvas Converse All Star low-top sneakers with white laces and classic rubber toe caps."
       }
     ]
@@ -364,41 +427,47 @@
     "id": "shoes-converse-3",
     "name": "Converse All Star White High-Tops",
     "description": "White Converse All Star high-top sneakers with red and black trim.",
-    "image": "/BrandTeesandMore/Shoes/All%20Star/Size%207/WhatsApp%20Image%202026-11-22%20at%206.16.56%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-16-56-pm.webp",
     "category": "Shoes",
     "brand": "Converse",
     "price": 7500,
-    "sizes": ["7"],
+    "sizes": [
+      "7"
+    ],
     "inStock": true
   },
   {
     "id": "shoes-nike-1",
     "name": "Nike White Accent Sneakers",
     "description": "White Nike low-top sneakers with dark and blue accent details.",
-    "image": "/BrandTeesandMore/Shoes/Nike/Size%207/WhatsApp%20Image%202026-11-22%20at%206.17.21%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-17-21-pm.webp",
     "category": "Shoes",
     "brand": "Nike",
     "price": 7500,
-    "sizes": ["7"],
+    "sizes": [
+      "7"
+    ],
     "inStock": true
   },
   {
     "id": "shoes-nike-2",
     "name": "Nike Mauve Retro Sneakers",
     "description": "Mauve Nike low-top sneakers with a retro panelled upper and light-colored sole.",
-    "image": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM%20(1).jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-14-51-pm-1.webp",
     "category": "Shoes",
     "brand": "Nike",
     "price": 7500,
-    "sizes": ["9"],
+    "sizes": [
+      "9"
+    ],
     "inStock": true,
     "galleryImages": [
       {
-        "src": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM%20(1).jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-14-51-pm-1.webp",
         "alt": "Mauve Nike low-top sneakers with a retro panelled upper and light-colored sole."
       },
       {
-        "src": "/BrandTeesandMore/Shoes/Nike/Size%209/WhatsApp%20Image%202026-11-22%20at%206.14.51%20PM.jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-14-51-pm.webp",
         "alt": "Mauve Nike low-top sneakers with a retro panelled upper and light-colored sole."
       }
     ]
@@ -407,19 +476,21 @@
     "id": "shoes-puma-1",
     "name": "Puma Stone Suede-Look Sneakers",
     "description": "Stone-colored Puma low-top sneakers with a textured upper, lace fastening, and gum-tone sole.",
-    "image": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.54%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-12-54-pm.webp",
     "category": "Shoes",
     "brand": "Puma",
     "price": 7500,
-    "sizes": ["10"],
+    "sizes": [
+      "10"
+    ],
     "inStock": true,
     "galleryImages": [
       {
-        "src": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.54%20PM.jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-12-54-pm.webp",
         "alt": "Stone-colored Puma low-top sneakers with a textured upper, lace fastening, and gum-tone sole."
       },
       {
-        "src": "/BrandTeesandMore/Shoes/Puma/Size%2010/WhatsApp%20Image%202026-11-22%20at%206.12.55%20PM.jpeg",
+        "src": "/images/products/whatsapp-image-2026-11-22-at-6-12-55-pm.webp",
         "alt": "Stone-colored Puma low-top sneakers with a textured upper, lace fastening, and gum-tone sole."
       }
     ]
@@ -428,22 +499,27 @@
     "id": "slippers-old-navy-1",
     "name": "Old Navy Blue Ombre Flip-Flops",
     "description": "Blue Old Navy thong sandals with a soft blue gradient footbed.",
-    "image": "/BrandTeesandMore/Slippers/Size%2012/WhatsApp%20Image%202026-11-22%20at%206.20.46%20PM.jpeg",
+    "image": "/images/products/slippers-size-12-whatsapp-image-2026-11-22-at-6-20-46-pm.webp",
     "category": "Slippers",
     "brand": "Old Navy",
     "price": 800,
-    "sizes": ["12", "13"],
+    "sizes": [
+      "12",
+      "13"
+    ],
     "inStock": true
   },
   {
     "id": "slippers-slippers-2",
     "name": "Tri-Stripe Slide Sandals",
     "description": "Light-colored slide sandals with red, white, and blue striped straps.",
-    "image": "/BrandTeesandMore/Slippers/Size%207/WhatsApp%20Image%202026-11-22%20at%206.18.00%20PM.jpeg",
+    "image": "/images/products/whatsapp-image-2026-11-22-at-6-18-00-pm.webp",
     "category": "Slippers",
     "brand": null,
     "price": 2500,
-    "sizes": ["7"],
+    "sizes": [
+      "7"
+    ],
     "inStock": true
   }
 ]

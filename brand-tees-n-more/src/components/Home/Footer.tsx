@@ -75,11 +75,11 @@ export function Footer() {
                 </span>
                 <a
                   className="hover:text-primary transition-colors"
-                  href="https://www.instagram.com/brandteesnmore/"
+                  href="https://www.instagram.com/teesnmorejam/"
                   rel="noopener noreferrer"
                   target="_blank"
                 >
-                  @brandteesnmore (Instagram)
+                  @teesnmorejam (Instagram)
                 </a>
               </li>
               <li className="flex items-center gap-space-xs">
@@ -87,12 +87,6 @@ export function Footer() {
                   <i className="fa-solid fa-phone"></i>
                 </span>
                 <span>Direct: +1 (876) 527-4609</span>
-              </li>
-              <li className="flex items-center gap-space-xs">
-                <span className="text-primary text-base">
-                  <i className="fa-regular fa-envelope"></i>
-                </span>
-                <span>orders@brandteesnmore.jm</span>
               </li>
             </ul>
           </div>

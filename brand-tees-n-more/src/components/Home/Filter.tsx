@@ -1,19 +1,9 @@
-import { products } from "../../data/products";
+import { products, sortSizes } from "../../data/products";
 import { useCatalog } from "../../context/CatalogContext";
 
 function getSizes() {
   const sizes = new Set(products.flatMap((product) => product.sizes));
-  return [...sizes].sort((a, b) => {
-    const sizeOrder = ["XS", "S", "M", "L", "XL", "XXL", "XXXL"];
-    const aIndex = sizeOrder.indexOf(a);
-    const bIndex = sizeOrder.indexOf(b);
-    if (aIndex >= 0 || bIndex >= 0) {
-      if (aIndex < 0) return 1;
-      if (bIndex < 0) return -1;
-      return aIndex - bIndex;
-    }
-    return Number(a) - Number(b);
-  });
+  return sortSizes([...sizes]);
 }
 
 export function Filter() {
@@ -25,6 +15,7 @@ export function Filter() {
     priceOnRequestOnly,
     toggleBrand,
     toggleCategory,
+    clearCategories,
     toggleSize,
     toggleInStock,
     togglePriceOnRequest,
@@ -35,7 +26,20 @@ export function Filter() {
       products.flatMap((product) => (product.brand ? [product.brand] : [])),
     ),
   ].sort();
-  const categories = [...new Set(products.map((product) => product.category))].sort();
+  const categoryValues = [...new Set(products.map((product) => product.category))];
+  const categoryOrder = ["Shirts", "Dresses", "Shoes", "Slippers"];
+  categoryValues.sort((a, b) => {
+    const aIndex = categoryOrder.indexOf(a);
+    const bIndex = categoryOrder.indexOf(b);
+    if (aIndex >= 0 && bIndex >= 0) return aIndex - bIndex;
+    if (aIndex >= 0) return -1;
+    if (bIndex >= 0) return 1;
+    return a.localeCompare(b);
+  });
+  const categories = ["All", ...categoryValues];
+  const allCategoriesSelected =
+    selectedCategories.length === 0 ||
+    categoryValues.every((category) => selectedCategories.includes(category));
   const sizes = getSizes();
   const inStockCount = products.filter((product) => product.inStock).length;
   const priceOnRequestCount = products.filter(
@@ -70,9 +74,11 @@ export function Filter() {
         </span>
         <div className="flex flex-col gap-space-xs">
           {categories.map((category) => {
-            const count = products.filter(
-              (product) => product.category === category,
-            ).length;
+            const count =
+              category === "All"
+                ? products.length
+                : products.filter((product) => product.category === category)
+                    .length;
             return (
               <label
                 className="flex items-center justify-between p-space-xs rounded-md hover:bg-surface-container cursor-pointer transition-colors group"
@@ -80,10 +86,18 @@ export function Filter() {
               >
                 <span className="flex items-center gap-space-xs font-body-md text-body-md text-on-surface group-hover:text-primary">
                   <input
-                    checked={selectedCategories.includes(category)}
+                    checked={
+                      category === "All"
+                        ? allCategoriesSelected
+                        : selectedCategories.includes(category)
+                    }
                     className="w-4 h-4 rounded text-primary accent-primary cursor-pointer"
                     onChange={() =>
-                      applyDesktopFilter(() => toggleCategory(category))
+                      applyDesktopFilter(() =>
+                        category === "All"
+                          ? clearCategories()
+                          : toggleCategory(category),
+                      )
                     }
                     type="checkbox"
                   />

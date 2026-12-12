@@ -41,7 +41,7 @@ export function MainProductArea({ onOpenFilters }: MainProductAreaProps) {
       return (
         queryTerms.every((term) => searchableText.includes(term)) &&
         (!selectedBrands.length ||
-          (product.brand !== null && selectedBrands.includes(product.brand))) &&
+          (!!product.brand && selectedBrands.includes(product.brand))) &&
         (!selectedCategories.length ||
           selectedCategories.includes(product.category)) &&
         (!selectedSizes.length ||

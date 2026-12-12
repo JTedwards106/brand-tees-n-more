@@ -6,13 +6,34 @@ export type GalleryImage = {
   src: string;
   alt: string;
 };
+
+const apparelSizeOrder = ["XXS", "XS", "S", "M", "L", "XL", "XXL", "XXXL"];
+
+export function sortSizes(sizes: readonly Size[]): Size[] {
+  return [...sizes].sort((a, b) => {
+    const aApparelIndex = apparelSizeOrder.indexOf(a);
+    const bApparelIndex = apparelSizeOrder.indexOf(b);
+
+    if (aApparelIndex >= 0 && bApparelIndex >= 0) {
+      return aApparelIndex - bApparelIndex;
+    }
+    if (aApparelIndex >= 0) return -1;
+    if (bApparelIndex >= 0) return 1;
+
+    const numericDifference = Number(a) - Number(b);
+    return Number.isNaN(numericDifference)
+      ? a.localeCompare(b)
+      : numericDifference;
+  });
+}
+
 export type Product = {
   id: string;
   name: string;
   description: string;
   image: string;
   category: string;
-  brand: string | null;
+  brand?: string | null;
   price: number | null;
   sizes: Size[];
   inStock: boolean;

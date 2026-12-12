@@ -1,4 +1,4 @@
-import type { Product, Size } from "../../data/products";
+import { sortSizes, type Product, type Size } from "../../data/products";
 import { formatProductPrice, formatPrice } from "../../utils/formatPrice";
 
 type ProductDetailsProps = {
@@ -76,11 +76,11 @@ export function ProductDetails({
           Select Size
         </span>
         <div
-          className="grid grid-cols-5 gap-2"
+          className="flex flex-wrap gap-2"
           role="group"
           aria-label="Select a size"
         >
-          {product.sizes.map((size) => {
+          {sortSizes(product.sizes).map((size) => {
             const available = !soldOut && product.sizes.includes(size);
             const active = selectedSize === size;
             return (
@@ -90,7 +90,7 @@ export function ProductDetails({
                 disabled={!available}
                 aria-pressed={active}
                 onClick={() => onSizeChange(size)}
-                className={`h-12 rounded-full font-label-lg text-label-lg flex items-center justify-center transition-all ${
+                className={`h-12 min-w-[3rem] rounded-full font-label-lg text-label-lg flex items-center justify-center transition-all ${
                   !available
                     ? "bg-surface-container-low text-outline/50 line-through cursor-not-allowed"
                     : active

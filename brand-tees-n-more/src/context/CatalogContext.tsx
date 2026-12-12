@@ -14,6 +14,7 @@ type CatalogContextValue = {
   setSearchQuery: (query: string) => void;
   toggleBrand: (brand: string) => void;
   toggleCategory: (category: string) => void;
+  clearCategories: () => void;
   toggleSize: (size: string) => void;
   toggleInStock: () => void;
   togglePriceOnRequest: () => void;
@@ -53,6 +54,7 @@ export function CatalogProvider({ children }: { children: ReactNode }) {
       setSelectedCategories((categories) =>
         toggleSelection(categories, category),
       ),
+    clearCategories: () => setSelectedCategories([]),
     toggleSize: (size) =>
       setSelectedSizes((sizes) => toggleSelection(sizes, size)),
     toggleInStock: () => setInStockOnly((selected) => !selected),
